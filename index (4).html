@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV &amp; Resume - Reizal Ubaidillah</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#090f1d',
+                            900: '#0f172a',
+                            800: '#1e293b',
+                        },
+                        emerald: {
+                            800: '#065f46',
+                            700: '#047857',
+                            600: '#059669',
+                        },
+                        gold: {
+                            600: '#b45309',
+                            500: '#d97706',
+                            400: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Styling Layar & Kertas A4 */
+        body {
+            background-color: #cbd5e1;
+            color: #1e293b;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Ukuran Standar A4 di Layar */
+        .a4-sheet {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 24px 50px -12px rgba(15, 23, 42, 0.28);
+            transition: all 0.25s ease;
+        }
+
+        /* Highlight saat Mode Edit Langsung Aktif */
+        .edit-mode-active [data-editable="true"] {
+            outline: 1.5px dashed #059669;
+            outline-offset: 2px;
+            background-color: rgba(16, 185, 129, 0.04);
+            border-radius: 4px;
+            cursor: text;
+            transition: background-color 0.2s ease;
+        }
+        .edit-mode-active [data-editable="true"]:focus {
+            outline: 2px solid #047857;
+            background-color: rgba(16, 185, 129, 0.09);
+        }
+
+        /* Konfigurasi Cetak / Simpan PDF (A4 Clean Layout) */
+        @page {
+            size: A4 portrait;
+            margin: 10mm 12mm;
+        }
+
+        @media print {
+            body {
+                background: #ffffff !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .a4-sheet {
+                width: 100% !important;
+                max-width: 100% !important;
+                min-height: 297mm !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+                border: none !important;
+            }
+            [data-editable="true"] {
+                outline: none !important;
+                background-color: transparent !important;
+            }
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            section, article {
+                break-inside: avoid;
+            }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-2\.5{left:0.625rem}.right-5{right:1.25rem}.top-0{top:0px}.z-50{z-index:50}.col-span-4{grid-column:span 4 / span 4}.col-span-8{grid-column:span 8 / span 8}.mx-auto{margin-left:auto;margin-right:auto}.mb-1\.5{margin-bottom:0.375rem}.ml-3{margin-left:0.75rem}.mr-1{margin-right:0.25rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mb-1{margin-bottom:0.25rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3{margin-bottom:0.75rem}.mb-6{margin-bottom:1.5rem}.mt-1{margin-top:0.25rem}.mt-3{margin-top:0.75rem}.mb-0\.5{margin-bottom:0.125rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mt-0\.5{margin-top:0.125rem}.mt-1\.5{margin-top:0.375rem}.mb-5{margin-bottom:1.25rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-9{height:2.25rem}.h-2{height:0.5rem}.h-20{height:5rem}.h-24{height:6rem}.max-h-40{max-height:10rem}.min-h-\[297mm\]{min-height:297mm}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-9{width:2.25rem}.w-full{width:100%}.w-2{width:0.5rem}.w-20{width:5rem}.w-24{width:6rem}.max-w-6xl{max-width:72rem}.max-w-\[210mm\]{max-width:210mm}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.translate-y-20{--tw-translate-y:5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-1{gap:0.25rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-x-4{column-gap:1rem}.gap-y-1\.5{row-gap:0.375rem}.gap-y-1{row-gap:0.25rem}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.125rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.125rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.break-all{word-break:break-all}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-b-2{border-bottom-width:2px}.border-b-4{border-bottom-width:4px}.border-l-2{border-left-width:2px}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-emerald-500\/40{border-color:rgb(16 185 129 / 0.4)}.border-rose-500\/40{border-color:rgb(244 63 94 / 0.4)}.border-rose-800\/60{border-color:rgb(159 18 57 / 0.6)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-700\/80{border-color:rgb(51 65 85 / 0.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-emerald-700\/30{border-color:rgb(4 120 87 / 0.3)}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42 / var(--tw-border-opacity, 1))}.border-emerald-400\/60{border-color:rgb(52 211 153 / 0.6)}.border-emerald-600{--tw-border-opacity:1;border-color:rgb(5 150 105 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-400{--tw-border-opacity:1;border-color:rgb(148 163 184 / var(--tw-border-opacity, 1))}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/60{border-color:rgb(253 230 138 / 0.6)}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-900{--tw-bg-opacity:1;background-color:rgb(6 78 59 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-rose-950\/70{background-color:rgb(76 5 25 / 0.7)}.bg-rose-950\/80{background-color:rgb(76 5 25 / 0.8)}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-800\/90{background-color:rgb(30 41 59 / 0.9)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-slate-950\/80{background-color:rgb(2 6 23 / 0.8)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-amber-50\/40{background-color:rgb(255 251 235 / 0.4)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-orange-500{--tw-gradient-to:#f97316 var(--tw-gradient-to-position)}.to-teal-700{--tw-gradient-to:#0f766e var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-3{padding:0.75rem}.p-7{padding:1.75rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.px-8{padding-left:2rem;padding-right:2rem}.py-7{padding-top:1.75rem;padding-bottom:1.75rem}.pb-14{padding-bottom:3.5rem}.pb-3{padding-bottom:0.75rem}.pl-8{padding-left:2rem}.pr-1{padding-right:0.25rem}.pr-2\.5{padding-right:0.625rem}.pt-2{padding-top:0.5rem}.pb-1\.5{padding-bottom:0.375rem}.pb-5{padding-bottom:1.25rem}.pl-4{padding-left:1rem}.pb-1{padding-bottom:0.25rem}.pt-4{padding-top:1rem}.pb-4{padding-bottom:1rem}.pl-5{padding-left:1.25rem}.pl-3\.5{padding-left:0.875rem}.text-center{text-align:center}.text-justify{text-align:justify}.font-display{font-family:Plus Jakarta Sans, sans-serif}.font-sans{font-family:Inter, sans-serif}.text-\[10\.5px\]{font-size:10.5px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11\.5px\]{font-size:11.5px}.text-\[12\.5px\]{font-size:12.5px}.text-\[12px\]{font-size:12px}.text-\[13\.5px\]{font-size:13.5px}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-\[13px\]{font-size:13px}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-tight{line-height:1.25}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-wider{letter-spacing:0.05em}.tracking-tight{letter-spacing:-0.025em}.tracking-widest{letter-spacing:0.1em}.tracking-wide{letter-spacing:0.025em}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-emerald-100{--tw-text-opacity:1;color:rgb(209 250 229 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184 / var(--tw-placeholder-opacity, 1))}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-amber-950\/40{--tw-shadow-color:rgb(69 26 3 / 0.4);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-950\/50{--tw-shadow-color:rgb(2 44 34 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.shadow-indigo-950\/50{--tw-shadow-color:rgb(30 27 75 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.shadow-rose-950\/50{--tw-shadow-color:rgb(76 5 25 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.shadow-sky-950\/50{--tw-shadow-color:rgb(8 47 73 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-400:hover{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-900:hover{--tw-bg-opacity:1;background-color:rgb(136 19 55 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-500:hover{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:from-amber-400:hover{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-orange-400:hover{--tw-gradient-to:#fb923c var(--tw-gradient-to-position)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-amber-500:focus{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.focus\:border-emerald-500:focus{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:mt-8{margin-top:2rem}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:p-6{padding:1.5rem}.sm\:p-10{padding:2.5rem}.sm\:p-11{padding:2.75rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}</style></head>
+<body class="pb-14">
+
+    <!-- ===================================================================== -->
+    <!-- TOOLBAR KONTROL INTERAKTIF (OTOMATIS HILANG SAAT PRINT / PDF)          -->
+    <!-- ===================================================================== -->
+    <div class="no-print sticky top-0 z-50 bg-slate-900 text-white border-b border-slate-700/80 shadow-2xl">
+        <div class="max-w-6xl mx-auto px-4 py-3 space-y-3">
+            
+            <!-- Baris 1: Judul, Bahasa, Mode Edit, & Tombol Cetak -->
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center font-display font-extrabold text-white text-sm shadow-md">
+                        CV
+                    </div>
+                    <div>
+                        <h1 class="font-display font-bold text-sm sm:text-base leading-tight">
+                            Multi-Template CV Studio — Reizal Ubaidillah
+                        </h1>
+                        <p class="text-[11px] text-slate-400">
+                            8 Template Profesional • Upload Foto Profil • Dwi-Bahasa (ID/EN) • Cetak PDF A4
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kontrol Aksi Kanan -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <!-- Toggle Bahasa -->
+                    <div class="inline-flex rounded-xl bg-slate-800 p-1 border border-slate-700" role="group" aria-label="Pilih Bahasa CV">
+                        <button type="button" id="btn-lang-id" onclick="setLanguage('id')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white transition-all">
+                            ID
+                        </button>
+                        <button type="button" id="btn-lang-en" onclick="setLanguage('en')" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-all">
+                            EN
+                        </button>
+                    </div>
+
+                    <!-- Toggle Mode Edit Teks Langsung -->
+                    <button type="button" id="btn-edit-mode" onclick="toggleEditMode()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition-all">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pen-line" aria-hidden="true" class="lucide lucide-pen-line w-3.5 h-3.5 text-amber-400"><path d="M13 21h8"></path><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg>
+                        <span id="edit-btn-label">Mode Edit: OFF</span>
+                    </button>
+
+                    <!-- Tombol Asisten AI Tambah / Perbarui Konten CV -->
+                    <button type="button" onclick="openAiModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 text-xs font-extrabold transition-all shadow-lg shadow-amber-950/40" title="Gunakan AI untuk membuat pengalaman proyek baru, skill, atau ringkasan profil">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" aria-hidden="true" class="lucide lucide-sparkles w-3.5 h-3.5"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+                        <span>+ Tambah Isi via AI</span>
+                    </button>
+
+                    <!-- Tombol Cetak / Simpan PDF -->
+                    <button type="button" onclick="window.print()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-all shadow-lg shadow-emerald-950/50">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="printer" aria-hidden="true" class="lucide lucide-printer w-3.5 h-3.5"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></svg>
+                        <span>Cetak / Simpan PDF</span>
+                    </button>
+
+                    <!-- Tombol Ekspor / Download HTML Standalone (Web) -->
+                    <button type="button" onclick="exportStandaloneHTML()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold transition-all shadow-lg shadow-sky-950/50" title="Unduh CV sebagai halaman web (.html) mandiri tanpa toolbar">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-code-2" aria-hidden="true" class="lucide lucide-file-code-2 w-3.5 h-3.5"><path d="M4 12.15V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3.35"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="m5 16-3 3 3 3"></path><path d="m9 22 3-3-3-3"></path></svg>
+                        <span>Download Web (.html)</span>
+                    </button>
+
+                    <!-- Tombol Buka Langsung di Tab Baru sebagai Web -->
+                    <button type="button" onclick="openStandaloneWebTab()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-all shadow-lg shadow-indigo-950/50" title="Buka langsung hasil CV sebagai halaman web bersih di tab baru">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+                        <span>Buka Web</span>
+                    </button>
+
+                    <!-- Tombol Publish index.html untuk GitHub Pages -->
+                    <button type="button" onclick="exportGitHubIndexHTML()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-bold transition-all shadow-lg shadow-rose-950/50" title="Unduh file index.html siap upload ke GitHub Pages (otomatis mode publik bersih, tapi tetap bisa dibuka mode admin dengan ?admin=1)">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cloud-upload" aria-hidden="true" class="lucide lucide-cloud-upload w-3.5 h-3.5"><path d="M12 13v8"></path><path d="M5 16.75A7 7 0 1115.71 9h1.79a4.5 4.5 0 011.5 8.742"></path><path d="m9 16 3-3 3 3"></path></svg>
+                        <span>Publish index.html</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Baris 2: Pemilih 8 Template & Upload Foto Profil -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-800">
+                <!-- Pemilih 8 Template -->
+                <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="text-[11px] font-semibold text-slate-400 mr-1">Template:</span>
+                    <button type="button" onclick="setTemplate('executive')" data-tpl="executive" class="tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition-all">1. Executive</button>
+                    <button type="button" onclick="setTemplate('sidebar')" data-tpl="sidebar" class="tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition-all">2. Sidebar</button>
+                    <button type="button" onclick="setTemplate('ats')" data-tpl="ats" class="tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition-all">3. Minimalist ATS</button>
+                    <button type="button" onclick="setTemplate('corporate')" data-tpl="corporate" class="tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-emerald-600 text-white transition-all">4. Corporate Gold</button>
+                    <button type="button" onclick="setTemplate('editorial')" data-tpl="editorial" class="tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition-all">5. Split Editorial</button>
+                    <button type="button" onclick="setTemplate('indigo')" data-tpl="indigo" class="tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition-all">6. Royal Indigo</button>
+                    <button type="button" onclick="setTemplate('nordic')" data-tpl="nordic" class="tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition-all">7. Nordic Timeline</button>
+                    <button type="button" onclick="setTemplate('twotone')" data-tpl="twotone" class="tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition-all">8. Compact Two-Tone</button>
+                </div>
+
+                <!-- Upload Foto & Bentuk Bingkai -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <input type="file" id="photo-upload-input" accept="image/*" class="hidden">
+                    <button type="button" onclick="document.getElementById('photo-upload-input').click()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-[11px] font-semibold text-emerald-300 transition-all">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="camera" aria-hidden="true" class="lucide lucide-camera w-3.5 h-3.5"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"></path><circle cx="12" cy="13" r="3"></circle></svg>
+                        <span id="upload-btn-label">Upload Foto</span>
+                    </button>
+                    <button type="button" id="btn-remove-photo" onclick="removeUploadedPhoto()" class="hidden px-2.5 py-1.5 rounded-lg bg-rose-950/80 hover:bg-rose-900 border border-rose-800/60 text-[11px] font-semibold text-rose-300 transition-all">
+                        Hapus
+                    </button>
+                    <div class="inline-flex rounded-lg bg-slate-800 p-0.5 border border-slate-700 text-[10.5px]">
+                        <button type="button" id="shape-circle" onclick="setPhotoStyle('circle')" class="px-2 py-1 rounded-md font-semibold text-slate-400 hover:text-white transition-all">Bulat</button>
+                        <button type="button" id="shape-rounded" onclick="setPhotoStyle('rounded')" class="px-2 py-1 rounded-md font-semibold text-slate-400 hover:text-white transition-all">Kotak</button>
+                        <button type="button" id="shape-hidden" onclick="setPhotoStyle('hidden')" class="px-2 py-1 rounded-md font-bold bg-slate-700 text-white transition-all">Sembunyi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Baris 3: Input Cepat Kontak Header CV -->
+            <div class="grid grid-cols-1 sm:grid-cols-4 gap-2 pt-2 border-t border-slate-800">
+                <div class="relative flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone" aria-hidden="true" class="lucide lucide-phone w-3.5 h-3.5 text-emerald-400 absolute left-2.5"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+                    <input type="text" id="input-wa" placeholder="No. WhatsApp (+62 812-...)" class="w-full pl-8 pr-2.5 py-1.5 rounded-lg bg-slate-800/90 border border-slate-700 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500">
+                </div>
+                <div class="relative flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" aria-hidden="true" class="lucide lucide-mail w-3.5 h-3.5 text-emerald-400 absolute left-2.5"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                    <input type="email" id="input-email" placeholder="Email (reizal@...)" class="w-full pl-8 pr-2.5 py-1.5 rounded-lg bg-slate-800/90 border border-slate-700 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500">
+                </div>
+                <div class="relative flex items-center">
+                    <i data-lucide="linkedin" class="w-3.5 h-3.5 text-emerald-400 absolute left-2.5"></i>
+                    <input type="text" id="input-linkedin" placeholder="LinkedIn / GitHub" class="w-full pl-8 pr-2.5 py-1.5 rounded-lg bg-slate-800/90 border border-slate-700 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500">
+                </div>
+                <div class="relative flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="globe" aria-hidden="true" class="lucide lucide-globe w-3.5 h-3.5 text-emerald-400 absolute left-2.5"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                    <input type="text" id="input-portfolio" placeholder="URL Portofolio Web" class="w-full pl-8 pr-2.5 py-1.5 rounded-lg bg-slate-800/90 border border-slate-700 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Info Mode Edit -->
+    <div id="edit-banner" class="no-print hidden max-w-[210mm] mx-auto mt-4 px-4 py-2.5 rounded-xl bg-emerald-900 text-emerald-100 text-xs flex items-center justify-between shadow-md">
+        <div class="flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="info" aria-hidden="true" class="lucide lucide-info w-4 h-4 text-emerald-300 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+            <span><strong>Mode Edit Aktif:</strong> Klik langsung pada teks mana saja di lembar CV untuk menyesuaikan kata-kata sebelum mencetak PDF.</span>
+        </div>
+        <button type="button" onclick="resetCurrentContent()" class="underline text-emerald-300 hover:text-white font-semibold ml-3 shrink-0">
+            Reset Teks
+        </button>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- LEMBAR DOKUMEN CV UTAMA (DIRENDER DINAMIS SESUAI TEMPLATE)            -->
+    <!-- ===================================================================== -->
+    <main id="cv-document" class="a4-sheet mt-6 sm:mt-8 text-slate-800 overflow-hidden">
+                <div>
+                    <header class="bg-slate-900 text-white px-8 py-7 border-b-4 border-amber-500 flex items-center justify-between gap-5">
+                        <div>
+                            <h1 data-editable="true" class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight uppercase">REIZAL UBAIDILLAH</h1>
+                            <p data-editable="true" class="text-amber-400 font-semibold text-xs sm:text-sm mt-1">Business Systems &amp; AI App Developer | Administrasi Keuangan &amp; Digitalisasi UMKM</p>
+                            <div class="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-[11px] text-slate-300">
+                                <span>Kabupaten Bandung, Jawa Barat</span> •
+                                <span>+6281929081004</span> •
+                                <span>reizalkkbe98@gmail.com</span> •
+                                <span>https://sites.google.com/view/rey-studio-web/reystudio</span>
+                            </div>
+                        </div>
+                        
+                    </header>
+
+                    <div class="p-8 space-y-6">
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 mb-2">RINGKASAN PROFIL</h2>
+                            <p data-editable="true" class="text-[12.5px] leading-relaxed text-slate-700 text-justify bg-amber-50/40 p-3.5 rounded-xl border border-amber-200/60">Profesional dengan latar belakang Akuntansi dan Keuangan Lembaga yang memiliki spesialisasi dalam merancang aplikasi web kustom, sistem Point of Sale (POS) &amp; inventaris ritel, serta orkestrasi alur kerja berbasis AI. Berpengalaman menerjemahkan proses operasional bisnis dan produksi kreatif menjadi aplikasi web mobile-first terintegrasi Google Sheets dan Google Apps Script untuk meningkatkan efisiensi kerja dan akurasi pencatatan.</p>
+                        </section>
+
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 border-b border-amber-200 pb-1 mb-3">PENGALAMAN PROYEK &amp; PENGEMBANGAN SISTEM</h2>
+                            <div class="space-y-4">
+                                
+                                    <article class="pl-3.5 border-l-2 border-amber-500">
+                                        <div class="flex flex-wrap justify-between items-baseline gap-2">
+                                            <h3 data-editable="true" class="font-bold text-[13.5px] text-slate-900">Pengembang Sistem Inventaris &amp; POS Multi-Channel (Butik Ryani)</h3>
+                                            <span data-editable="true" class="text-[11px] font-bold text-amber-700">2025 – Sekarang</span>
+                                        </div>
+                                        <p data-editable="true" class="text-[11.5px] text-slate-500 font-medium mb-1.5">Proyek Implementasi Sistem Ritel &amp; Keuangan UMKM</p>
+                                        <ul class="list-disc pl-4 space-y-1 text-[12px] text-slate-700 leading-relaxed">
+                                            <li data-editable="true">Merancang dan membangun aplikasi web mobile-first untuk manajemen stok gudang pusat (Gudang Ryani) serta distribusi stok dan pencatatan penjualan konsinyasi/mitra secara real-time.</li><li data-editable="true">Mengembangkan modul manajemen stok pameran (event) dengan fitur auto-return otomatis untuk sisa barang tidak terjual, fitur input massal (copy-paste), serta dukungan cetak struk termal 58mm/80mm dan ekspor laporan keuangan PDF berbasis Google Sheets &amp; Google Apps Script.</li>
+                                        </ul>
+                                    </article>
+                                
+                                    <article class="pl-3.5 border-l-2 border-amber-500">
+                                        <div class="flex flex-wrap justify-between items-baseline gap-2">
+                                            <h3 data-editable="true" class="font-bold text-[13.5px] text-slate-900">Pengembang AI Animation Production Orchestrator</h3>
+                                            <span data-editable="true" class="text-[11px] font-bold text-amber-700">2025 – Sekarang</span>
+                                        </div>
+                                        <p data-editable="true" class="text-[11.5px] text-slate-500 font-medium mb-1.5">Alat Otomasi Produksi Konten Kreatif &amp; Storytelling</p>
+                                        <ul class="list-disc pl-4 space-y-1 text-[12px] text-slate-700 leading-relaxed">
+                                            <li data-editable="true">Membangun aplikasi manajemen produksi serial animasi multi-episode yang menjaga konsistensi alur cerita bersambung lintas episode.</li><li data-editable="true">Mengotomasi pemisahan dialog/narasi per karakter lengkap dengan penanda ekspresi siap pakai untuk ElevenLabs, menyusun render prompt teroptimasi untuk Claude (arahan kamera, gerakan &amp; SFX), serta generator metadata unggahan dengan fitur auto-save lokal.</li>
+                                        </ul>
+                                    </article>
+                                
+                                    <article class="pl-3.5 border-l-2 border-amber-500">
+                                        <div class="flex flex-wrap justify-between items-baseline gap-2">
+                                            <h3 data-editable="true" class="font-bold text-[13.5px] text-slate-900">Pengembang Fashion Lookbook &amp; Short-Form Video Prompt Generator</h3>
+                                            <span data-editable="true" class="text-[11px] font-bold text-amber-700">2025 – Sekarang</span>
+                                        </div>
+                                        <p data-editable="true" class="text-[11.5px] text-slate-500 font-medium mb-1.5">Otomasi Konten Visual E-Commerce</p>
+                                        <ul class="list-disc pl-4 space-y-1 text-[12px] text-slate-700 leading-relaxed">
+                                            <li data-editable="true">Menciptakan sistem generator katalog visual dengan alur background-first yang menganalisis detail tekstur pakaian dari foto produk dan menghasilkan variasi pose editorial dinamis.</li><li data-editable="true">Mengintegrasikan alur prompt gerak ke Google Flow untuk menjaga konsistensi wajah model dan detail pakaian pada produksi video pendek pemasaran.</li>
+                                        </ul>
+                                    </article>
+                                
+                                    <article class="pl-3.5 border-l-2 border-amber-500">
+                                        <div class="flex flex-wrap justify-between items-baseline gap-2">
+                                            <h3 data-editable="true" class="font-bold text-[13.5px] text-slate-900">Pengembang Aplikasi Simulasi CAT CPNS (SKD &amp; SKB)</h3>
+                                            <span data-editable="true" class="text-[11px] font-bold text-amber-700">2024 – 2025</span>
+                                        </div>
+                                        <p data-editable="true" class="text-[11.5px] text-slate-500 font-medium mb-1.5">Platform Evaluasi &amp; EdTech Berbasis Web</p>
+                                        <ul class="list-disc pl-4 space-y-1 text-[12px] text-slate-700 leading-relaxed">
+                                            <li data-editable="true">Membangun platform latihan Computer Assisted Test (CAT) untuk Seleksi Kompetensi Dasar (SKD) dan Seleksi Kompetensi Bidang (SKB) dengan sistem pengacakan soal otomatis.</li><li data-editable="true">Menyediakan panel manajemen CRUD bank soal, validasi akses berbasis kode sesi, pengatur waktu ujian realistis, dan kalkulasi skor instan.</li>
+                                        </ul>
+                                    </article>
+                                
+                            </div>
+                        </section>
+
+                        <div class="grid sm:grid-cols-2 gap-6 pt-2">
+                            <section>
+                                <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 border-b border-amber-200 pb-1 mb-2.5">KOMPETENSI TEKNIS &amp; OPERASIONAL</h2>
+                                <div class="space-y-2">
+                                    
+                                        <div>
+                                            <h3 data-editable="true" class="font-bold text-[11.5px] text-slate-900">Pengembangan Aplikasi &amp; Database</h3>
+                                            <p data-editable="true" class="text-[11px] text-slate-600 leading-relaxed">Google AI Studio, Google Apps Script, Google Sheets Backend, HTML5/CSS3/Tailwind CSS, JavaScript Modern, Mobile-First UI/UX, CRUD Systems, Thermal Receipt Printing (58/80mm).</p>
+                                        </div>
+                                    
+                                        <div>
+                                            <h3 data-editable="true" class="font-bold text-[11.5px] text-slate-900">Otomasi &amp; Orkestrasi AI</h3>
+                                            <p data-editable="true" class="text-[11px] text-slate-600 leading-relaxed">Prompt Engineering, Gemini Multimodal, Claude Render Pipeline, ElevenLabs Voice Script Structuring, Google Flow Visual Consistency.</p>
+                                        </div>
+                                    
+                                        <div>
+                                            <h3 data-editable="true" class="font-bold text-[11.5px] text-slate-900">Administrasi &amp; Keuangan</h3>
+                                            <p data-editable="true" class="text-[11px] text-slate-600 leading-relaxed">Akuntansi Dasar &amp; Keuangan Lembaga, Manajemen Inventaris Multi-Channel, Rekonsiliasi Stok &amp; Penjualan Konsinyasi, Penyusunan Laporan Operasional.</p>
+                                        </div>
+                                    
+                                </div>
+                            </section>
+                            <div class="space-y-5">
+                                <section>
+                                    <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 border-b border-amber-200 pb-1 mb-2">RIWAYAT PENDIDIKAN</h2>
+                                    
+                                        <div class="mb-2">
+                                            <h3 data-editable="true" class="font-bold text-[12px] text-slate-900">Pendidikan Menengah Kejuruan — Jurusan Akuntansi dan Keuangan Lembaga</h3>
+                                            <p data-editable="true" class="text-[11px] text-slate-600">SMK (Bidang Keahlian Bisnis dan Manajemen) (Lulus)</p>
+                                        </div>
+                                    
+                                </section>
+                                <section>
+                                    <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 border-b border-amber-200 pb-1 mb-2">AKTIVITAS &amp; FOKUS PENGEMBANGAN</h2>
+                                    <ul class="list-disc pl-4 space-y-1 text-[11.5px] text-slate-700">
+                                        <li data-editable="true">Pengembang independen solusi digitalisasi UMKM dan alat otomasi alur kerja berbasis AI.</li><li data-editable="true">Aktif mendalami bidang administrasi publik, analisis kebijakan, dan kompetensi Aparatur Sipil Negara (ASN/CPNS).</li>
+                                    </ul>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+    <!-- Tombol Cetak Mengambang (Hanya muncul saat Mode Publik / Tanpa Toolbar) -->
+    <div id="public-floating-actions" class="no-print hidden fixed bottom-5 right-5 z-50 flex items-center gap-2">
+        <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-full bg-slate-900 hover:bg-emerald-600 text-white text-xs font-bold shadow-xl transition-all flex items-center gap-2 cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="printer" aria-hidden="true" class="lucide lucide-printer w-4 h-4 text-emerald-400"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></svg>
+            <span>Cetak / Simpan PDF</span>
+        </button>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL ASISTEN AI GENERATOR KONTEN CV (GEMINI API)                     -->
+    <!-- ===================================================================== -->
+    <div id="ai-cv-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-xl w-full p-5 sm:p-6 text-white shadow-2xl space-y-4">
+            <div class="flex items-start justify-between gap-3 border-b border-slate-800 pb-3">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-amber-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" aria-hidden="true" class="lucide lucide-sparkles w-5 h-5"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+                    </div>
+                    <div>
+                        <h2 class="font-display font-bold text-base text-white">Asisten AI Generator Isi CV</h2>
+                        <p class="text-[11px] text-slate-400">Otomatis menyusun poin CV profesional dalam Bahasa Indonesia &amp; Inggris</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeAiModal()" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x w-4 h-4"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+                </button>
+            </div>
+
+            <!-- Pilihan Bagian CV yang Ingin Ditambah / Diubah -->
+            <div>
+                <label for="ai-section-type" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Pilih Bagian CV yang Ingin Ditambahkan / Diperbarui:
+                </label>
+                <select id="ai-section-type" onchange="updateAiPlaceholder()" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-xs sm:text-sm text-white focus:outline-none focus:border-amber-500">
+                    <option value="experience">Tambah Pengalaman Proyek / Kerja Baru</option>
+                    <option value="skill">Tambah Kategori Kompetensi / Skill Baru</option>
+                    <option value="activity">Tambah Sertifikasi / Pelatihan / Aktivitas Baru</option>
+                    <option value="education">Tambah Riwayat Pendidikan Baru</option>
+                    <option value="summary">Tulis Ulang Ringkasan Profil (Tailored ke Lowongan)</option>
+                </select>
+            </div>
+
+            <!-- Input Catatan Singkat Pengguna -->
+            <div>
+                <label for="ai-user-notes" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Tuliskan Catatan Singkat / Poin Mentah Anda:
+                </label>
+                <textarea id="ai-user-notes" rows="4" placeholder="Contoh: Baru selesai bikin aplikasi kasir warung kopi pakai Google Sheets, bisa hitung HPP otomatis, cetak struk bluetooth, dan rekap laba rugi harian (Mei 2026 - Sekarang)." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-amber-500"></textarea>
+            </div>
+
+            <!-- Area Pratinjau Hasil AI -->
+            <div id="ai-preview-box" class="hidden rounded-xl bg-slate-950 border border-emerald-500/30 p-3.5 space-y-2">
+                <div class="flex items-center justify-between">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle-2" aria-hidden="true" class="lucide lucide-check-circle-2 w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                        <span>Hasil Generasi AI (Siap Dipasang ke ID &amp; EN)</span>
+                    </span>
+                </div>
+                <div id="ai-preview-content" class="text-xs text-slate-200 space-y-1.5 max-h-40 overflow-y-auto pr-1"></div>
+            </div>
+
+            <!-- Error Box -->
+            <div id="ai-error-box" class="hidden rounded-xl bg-rose-950/70 border border-rose-500/40 px-3.5 py-2.5 text-xs text-rose-200"></div>
+
+            <!-- Tombol Aksi Modal -->
+            <div class="flex flex-wrap items-center justify-end gap-2.5 pt-2 border-t border-slate-800">
+                <button type="button" onclick="closeAiModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-300">
+                    Batal
+                </button>
+                <button type="button" id="btn-generate-ai" onclick="generateCvContentWithAI()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wand-2" aria-hidden="true" class="lucide lucide-wand-2 w-3.5 h-3.5"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path><path d="m14 7 3 3"></path><path d="M5 6v4"></path><path d="M19 14v4"></path><path d="M10 2v2"></path><path d="M7 8H3"></path><path d="M21 16h-4"></path><path d="M11 3H9"></path></svg>
+                    <span id="btn-generate-ai-label">Generate dengan AI</span>
+                </button>
+                <button type="button" id="btn-apply-ai" onclick="applyGeneratedAiContent()" class="hidden inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-extrabold transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus-circle" aria-hidden="true" class="lucide lucide-plus-circle w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+                    <span>Pasang ke CV Sekarang</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFIKASI -->
+    <div id="toast" class="no-print fixed bottom-5 right-5 z-50 transform transition-all duration-300 pointer-events-none translate-y-20 opacity-0">
+        <div class="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-slate-900 border border-emerald-500/40 text-white text-xs font-medium shadow-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle" aria-hidden="true" class="lucide lucide-check-circle w-4 h-4 text-emerald-400 shrink-0"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11 3 3L22 4"></path></svg>
+            <span id="toast-text">File index.html siap upload ke GitHub! Link publik otomatis mode baca-saja.</span>
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. STATE APLIKASI & KONTAK
+        // =========================================================================
+        const PHOTO_STORAGE_KEY = 'reizal_cv_profile_photo_v1';
+        const CV_DATA_STORAGE_KEY = 'reizal_cv_custom_data_v1';
+        const EMBEDDED_CV_CONFIG = /*__EMBEDDED_CV_CONFIG__*/ {"isPublished":true,"currentLang":"id","currentTemplate":"corporate","photoStyle":"hidden","uploadedPhotoDataUrl":null,"contactState":{"location":"Kabupaten Bandung, Jawa Barat","wa":"+6281929081004","email":"reizalkkbe98@gmail.com","linkedin":"linkedin.com/in/reizal-ubaidillah","portfolio":"https://sites.google.com/view/rey-studio-web/reystudio"},"cvTranslations":{"id":{"name":"REIZAL UBAIDILLAH","headline":"Business Systems & AI App Developer | Administrasi Keuangan & Digitalisasi UMKM","labels":{"summary":"RINGKASAN PROFIL","experience":"PENGALAMAN PROYEK & PENGEMBANGAN SISTEM","skills":"KOMPETENSI TEKNIS & OPERASIONAL","education":"RIWAYAT PENDIDIKAN","activities":"AKTIVITAS & FOKUS PENGEMBANGAN","contact":"KONTAK & TAUTAN"},"summary":"Profesional dengan latar belakang Akuntansi dan Keuangan Lembaga yang memiliki spesialisasi dalam merancang aplikasi web kustom, sistem Point of Sale (POS) & inventaris ritel, serta orkestrasi alur kerja berbasis AI. Berpengalaman menerjemahkan proses operasional bisnis dan produksi kreatif menjadi aplikasi web mobile-first terintegrasi Google Sheets dan Google Apps Script untuk meningkatkan efisiensi kerja dan akurasi pencatatan.","experiences":[{"role":"Pengembang Sistem Inventaris & POS Multi-Channel (Butik Ryani)","org":"Proyek Implementasi Sistem Ritel & Keuangan UMKM","period":"2025 – Sekarang","bullets":["Merancang dan membangun aplikasi web mobile-first untuk manajemen stok gudang pusat (Gudang Ryani) serta distribusi stok dan pencatatan penjualan konsinyasi/mitra secara real-time.","Mengembangkan modul manajemen stok pameran (event) dengan fitur auto-return otomatis untuk sisa barang tidak terjual, fitur input massal (copy-paste), serta dukungan cetak struk termal 58mm/80mm dan ekspor laporan keuangan PDF berbasis Google Sheets & Google Apps Script."]},{"role":"Pengembang AI Animation Production Orchestrator","org":"Alat Otomasi Produksi Konten Kreatif & Storytelling","period":"2025 – Sekarang","bullets":["Membangun aplikasi manajemen produksi serial animasi multi-episode yang menjaga konsistensi alur cerita bersambung lintas episode.","Mengotomasi pemisahan dialog/narasi per karakter lengkap dengan penanda ekspresi siap pakai untuk ElevenLabs, menyusun render prompt teroptimasi untuk Claude (arahan kamera, gerakan & SFX), serta generator metadata unggahan dengan fitur auto-save lokal."]},{"role":"Pengembang Fashion Lookbook & Short-Form Video Prompt Generator","org":"Otomasi Konten Visual E-Commerce","period":"2025 – Sekarang","bullets":["Menciptakan sistem generator katalog visual dengan alur background-first yang menganalisis detail tekstur pakaian dari foto produk dan menghasilkan variasi pose editorial dinamis.","Mengintegrasikan alur prompt gerak ke Google Flow untuk menjaga konsistensi wajah model dan detail pakaian pada produksi video pendek pemasaran."]},{"role":"Pengembang Aplikasi Simulasi CAT CPNS (SKD & SKB)","org":"Platform Evaluasi & EdTech Berbasis Web","period":"2024 – 2025","bullets":["Membangun platform latihan Computer Assisted Test (CAT) untuk Seleksi Kompetensi Dasar (SKD) dan Seleksi Kompetensi Bidang (SKB) dengan sistem pengacakan soal otomatis.","Menyediakan panel manajemen CRUD bank soal, validasi akses berbasis kode sesi, pengatur waktu ujian realistis, dan kalkulasi skor instan."]}],"skills":[{"category":"Pengembangan Aplikasi & Database","items":"Google AI Studio, Google Apps Script, Google Sheets Backend, HTML5/CSS3/Tailwind CSS, JavaScript Modern, Mobile-First UI/UX, CRUD Systems, Thermal Receipt Printing (58/80mm)."},{"category":"Otomasi & Orkestrasi AI","items":"Prompt Engineering, Gemini Multimodal, Claude Render Pipeline, ElevenLabs Voice Script Structuring, Google Flow Visual Consistency."},{"category":"Administrasi & Keuangan","items":"Akuntansi Dasar & Keuangan Lembaga, Manajemen Inventaris Multi-Channel, Rekonsiliasi Stok & Penjualan Konsinyasi, Penyusunan Laporan Operasional."}],"education":[{"degree":"Pendidikan Menengah Kejuruan — Jurusan Akuntansi dan Keuangan Lembaga","school":"SMK (Bidang Keahlian Bisnis dan Manajemen)","year":"Lulus"}],"activities":["Pengembang independen solusi digitalisasi UMKM dan alat otomasi alur kerja berbasis AI.","Aktif mendalami bidang administrasi publik, analisis kebijakan, dan kompetensi Aparatur Sipil Negara (ASN/CPNS)."]},"en":{"name":"REIZAL UBAIDILLAH","headline":"Business Systems & AI App Developer | Financial Administration & SME Digitalization","labels":{"summary":"PROFESSIONAL SUMMARY","experience":"PROJECT & SYSTEM DEVELOPMENT EXPERIENCE","skills":"TECHNICAL & OPERATIONAL COMPETENCIES","education":"EDUCATION","activities":"ACTIVITIES & DEVELOPMENT FOCUS","contact":"CONTACT & LINKS"},"summary":"Detail-oriented professional with a background in Institutional Accounting and Finance, specializing in building custom web applications, retail Point of Sale (POS) & inventory systems, and AI-powered workflow orchestrators. Experienced in translating business operations and creative production pipelines into mobile-first web apps integrated with Google Sheets and Google Apps Script to boost efficiency and reporting accuracy.","experiences":[{"role":"Multi-Channel Inventory & POS System Developer (Butik Ryani)","org":"Retail & SME Financial System Implementation","period":"2025 – Present","bullets":["Designed and built a mobile-first web application for central warehouse stock control (Gudang Ryani) and real-time consignment partner stock/sales tracking.","Engineered an exhibition/event stock module featuring automated auto-return for unsold items, bulk copy-paste data entry, 58mm/80mm thermal receipt printing, and PDF financial reporting backed by Google Sheets & Google Apps Script."]},{"role":"AI Animation Production Orchestrator Developer","org":"Creative Content & Storytelling Automation Tool","period":"2025 – Present","bullets":["Built a multi-episode animated series production manager that preserves narrative continuity across serialized episodes.","Automated per-character script separation with expression tags formatted for ElevenLabs, structured video rendering prompts optimized for Claude (camera, motion & SFX), and generated upload SEO metadata with local auto-save."]},{"role":"Fashion Lookbook & Short-Form Video Prompt Generator Developer","org":"E-Commerce Visual Content Automation","period":"2025 – Present","bullets":["Created a visual catalog generator utilizing a background-first workflow to analyze garment details from product photos and generate dynamic editorial poses.","Integrated motion prompt pipelines with Google Flow to maintain facial and apparel consistency in short-form promotional videos."]},{"role":"CAT CPNS Exam Simulation Developer (SKD & SKB)","org":"Web-Based Assessment & EdTech Platform","period":"2024 – 2025","bullets":["Developed a Computer Assisted Test (CAT) simulation platform for civil service exam preparation (SKD & SKB) with automated question randomization.","Implemented full question-bank CRUD management, session-code access control, realistic exam timers, and instant score evaluation."]}],"skills":[{"category":"App Development & Database","items":"Google AI Studio, Google Apps Script, Google Sheets Backend, HTML5/CSS3/Tailwind CSS, Modern JavaScript, Mobile-First UI/UX, CRUD Systems, Thermal Receipt Printing (58/80mm)."},{"category":"AI Automation & Orchestration","items":"Prompt Engineering, Gemini Multimodal, Claude Render Pipeline, ElevenLabs Voice Script Structuring, Google Flow Visual Consistency."},{"category":"Administration & Finance","items":"Institutional Accounting & Finance, Multi-Channel Inventory Control, Consignment Stock & Sales Reconciliation, Operational Reporting."}],"education":[{"degree":"Vocational High School — Institutional Accounting and Finance","school":"SMK (Business and Management Major)","year":"Graduated"}],"activities":["Independent developer of custom SME digitalization tools and AI workflow automation.","Actively studying public administration, policy analysis, and Indonesian Civil Service (ASN/CPNS) competencies."]}}} /*__END_EMBEDDED_CV_CONFIG__*/;
+
+        let currentLang = EMBEDDED_CV_CONFIG?.currentLang || 'id';
+        let currentTemplate = EMBEDDED_CV_CONFIG?.currentTemplate || 'executive'; // 'executive' | 'sidebar' | 'ats' | 'corporate' | 'editorial' | 'indigo' | 'nordic' | 'twotone'
+        let photoStyle = EMBEDDED_CV_CONFIG?.photoStyle || 'circle';         // 'circle' | 'rounded' | 'hidden'
+        let uploadedPhotoDataUrl = EMBEDDED_CV_CONFIG?.uploadedPhotoDataUrl || null;
+        let isEditMode = false;
+        let lastAiGeneratedResult = null;
+
+        // Cek apakah halaman dibuka dalam mode publik (misalnya setelah di-hosting di GitHub Pages)
+        const urlParams = new URLSearchParams(window.location.search);
+        const isForceAdmin = urlParams.get('admin') === '1';
+        let isPublicViewMode = Boolean(EMBEDDED_CV_CONFIG?.isPublished) && !isForceAdmin;
+
+        if (!uploadedPhotoDataUrl) {
+            try {
+                uploadedPhotoDataUrl = localStorage.getItem(PHOTO_STORAGE_KEY);
+            } catch (e) {}
+        }
+
+        const contactState = Object.assign({
+            location: 'Kabupaten Bandung, Jawa Barat',
+            wa: '+62 8XX-XXXX-XXXX',
+            email: 'reizal.ubaidillah@email.com',
+            linkedin: 'linkedin.com/in/reizal-ubaidillah',
+            portfolio: 'reizal-portofolio.web.app'
+        }, EMBEDDED_CV_CONFIG?.contactState || {});
+
+        // =========================================================================
+        // 2. DATA KONTEN CV DWI-BAHASA (INDONESIA & ENGLISH)
+        // =========================================================================
+        const cvTranslations = {
+            id: {
+                name: "REIZAL UBAIDILLAH",
+                headline: "Business Systems & AI App Developer | Administrasi Keuangan & Digitalisasi UMKM",
+                labels: {
+                    summary: "RINGKASAN PROFIL",
+                    experience: "PENGALAMAN PROYEK & PENGEMBANGAN SISTEM",
+                    skills: "KOMPETENSI TEKNIS & OPERASIONAL",
+                    education: "RIWAYAT PENDIDIKAN",
+                    activities: "AKTIVITAS & FOKUS PENGEMBANGAN",
+                    contact: "KONTAK & TAUTAN"
+                },
+                summary: "Profesional dengan latar belakang Akuntansi dan Keuangan Lembaga yang memiliki spesialisasi dalam merancang aplikasi web kustom, sistem Point of Sale (POS) & inventaris ritel, serta orkestrasi alur kerja berbasis AI. Berpengalaman menerjemahkan proses operasional bisnis dan produksi kreatif menjadi aplikasi web mobile-first terintegrasi Google Sheets dan Google Apps Script untuk meningkatkan efisiensi kerja dan akurasi pencatatan.",
+                experiences: [
+                    {
+                        role: "Pengembang Sistem Inventaris & POS Multi-Channel (Butik Ryani)",
+                        org: "Proyek Implementasi Sistem Ritel & Keuangan UMKM",
+                        period: "2025 – Sekarang",
+                        bullets: [
+                            "Merancang dan membangun aplikasi web mobile-first untuk manajemen stok gudang pusat (Gudang Ryani) serta distribusi stok dan pencatatan penjualan konsinyasi/mitra secara real-time.",
+                            "Mengembangkan modul manajemen stok pameran (event) dengan fitur auto-return otomatis untuk sisa barang tidak terjual, fitur input massal (copy-paste), serta dukungan cetak struk termal 58mm/80mm dan ekspor laporan keuangan PDF berbasis Google Sheets & Google Apps Script."
+                        ]
+                    },
+                    {
+                        role: "Pengembang AI Animation Production Orchestrator",
+                        org: "Alat Otomasi Produksi Konten Kreatif & Storytelling",
+                        period: "2025 – Sekarang",
+                        bullets: [
+                            "Membangun aplikasi manajemen produksi serial animasi multi-episode yang menjaga konsistensi alur cerita bersambung lintas episode.",
+                            "Mengotomasi pemisahan dialog/narasi per karakter lengkap dengan penanda ekspresi siap pakai untuk ElevenLabs, menyusun render prompt teroptimasi untuk Claude (arahan kamera, gerakan & SFX), serta generator metadata unggahan dengan fitur auto-save lokal."
+                        ]
+                    },
+                    {
+                        role: "Pengembang Fashion Lookbook & Short-Form Video Prompt Generator",
+                        org: "Otomasi Konten Visual E-Commerce",
+                        period: "2025 – Sekarang",
+                        bullets: [
+                            "Menciptakan sistem generator katalog visual dengan alur background-first yang menganalisis detail tekstur pakaian dari foto produk dan menghasilkan variasi pose editorial dinamis.",
+                            "Mengintegrasikan alur prompt gerak ke Google Flow untuk menjaga konsistensi wajah model dan detail pakaian pada produksi video pendek pemasaran."
+                        ]
+                    },
+                    {
+                        role: "Pengembang Aplikasi Simulasi CAT CPNS (SKD & SKB)",
+                        org: "Platform Evaluasi & EdTech Berbasis Web",
+                        period: "2024 – 2025",
+                        bullets: [
+                            "Membangun platform latihan Computer Assisted Test (CAT) untuk Seleksi Kompetensi Dasar (SKD) dan Seleksi Kompetensi Bidang (SKB) dengan sistem pengacakan soal otomatis.",
+                            "Menyediakan panel manajemen CRUD bank soal, validasi akses berbasis kode sesi, pengatur waktu ujian realistis, dan kalkulasi skor instan."
+                        ]
+                    }
+                ],
+                skills: [
+                    {
+                        category: "Pengembangan Aplikasi & Database",
+                        items: "Google AI Studio, Google Apps Script, Google Sheets Backend, HTML5/CSS3/Tailwind CSS, JavaScript Modern, Mobile-First UI/UX, CRUD Systems, Thermal Receipt Printing (58/80mm)."
+                    },
+                    {
+                        category: "Otomasi & Orkestrasi AI",
+                        items: "Prompt Engineering, Gemini Multimodal, Claude Render Pipeline, ElevenLabs Voice Script Structuring, Google Flow Visual Consistency."
+                    },
+                    {
+                        category: "Administrasi & Keuangan",
+                        items: "Akuntansi Dasar & Keuangan Lembaga, Manajemen Inventaris Multi-Channel, Rekonsiliasi Stok & Penjualan Konsinyasi, Penyusunan Laporan Operasional."
+                    }
+                ],
+                education: [
+                    {
+                        degree: "Pendidikan Menengah Kejuruan — Jurusan Akuntansi dan Keuangan Lembaga",
+                        school: "SMK (Bidang Keahlian Bisnis dan Manajemen)",
+                        year: "Lulus"
+                    }
+                ],
+                activities: [
+                    "Pengembang independen solusi digitalisasi UMKM dan alat otomasi alur kerja berbasis AI.",
+                    "Aktif mendalami bidang administrasi publik, analisis kebijakan, dan kompetensi Aparatur Sipil Negara (ASN/CPNS)."
+                ]
+            },
+            en: {
+                name: "REIZAL UBAIDILLAH",
+                headline: "Business Systems & AI App Developer | Financial Administration & SME Digitalization",
+                labels: {
+                    summary: "PROFESSIONAL SUMMARY",
+                    experience: "PROJECT & SYSTEM DEVELOPMENT EXPERIENCE",
+                    skills: "TECHNICAL & OPERATIONAL COMPETENCIES",
+                    education: "EDUCATION",
+                    activities: "ACTIVITIES & DEVELOPMENT FOCUS",
+                    contact: "CONTACT & LINKS"
+                },
+                summary: "Detail-oriented professional with a background in Institutional Accounting and Finance, specializing in building custom web applications, retail Point of Sale (POS) & inventory systems, and AI-powered workflow orchestrators. Experienced in translating business operations and creative production pipelines into mobile-first web apps integrated with Google Sheets and Google Apps Script to boost efficiency and reporting accuracy.",
+                experiences: [
+                    {
+                        role: "Multi-Channel Inventory & POS System Developer (Butik Ryani)",
+                        org: "Retail & SME Financial System Implementation",
+                        period: "2025 – Present",
+                        bullets: [
+                            "Designed and built a mobile-first web application for central warehouse stock control (Gudang Ryani) and real-time consignment partner stock/sales tracking.",
+                            "Engineered an exhibition/event stock module featuring automated auto-return for unsold items, bulk copy-paste data entry, 58mm/80mm thermal receipt printing, and PDF financial reporting backed by Google Sheets & Google Apps Script."
+                        ]
+                    },
+                    {
+                        role: "AI Animation Production Orchestrator Developer",
+                        org: "Creative Content & Storytelling Automation Tool",
+                        period: "2025 – Present",
+                        bullets: [
+                            "Built a multi-episode animated series production manager that preserves narrative continuity across serialized episodes.",
+                            "Automated per-character script separation with expression tags formatted for ElevenLabs, structured video rendering prompts optimized for Claude (camera, motion & SFX), and generated upload SEO metadata with local auto-save."
+                        ]
+                    },
+                    {
+                        role: "Fashion Lookbook & Short-Form Video Prompt Generator Developer",
+                        org: "E-Commerce Visual Content Automation",
+                        period: "2025 – Present",
+                        bullets: [
+                            "Created a visual catalog generator utilizing a background-first workflow to analyze garment details from product photos and generate dynamic editorial poses.",
+                            "Integrated motion prompt pipelines with Google Flow to maintain facial and apparel consistency in short-form promotional videos."
+                        ]
+                    },
+                    {
+                        role: "CAT CPNS Exam Simulation Developer (SKD & SKB)",
+                        org: "Web-Based Assessment & EdTech Platform",
+                        period: "2024 – 2025",
+                        bullets: [
+                            "Developed a Computer Assisted Test (CAT) simulation platform for civil service exam preparation (SKD & SKB) with automated question randomization.",
+                            "Implemented full question-bank CRUD management, session-code access control, realistic exam timers, and instant score evaluation."
+                        ]
+                    }
+                ],
+                skills: [
+                    {
+                        category: "App Development & Database",
+                        items: "Google AI Studio, Google Apps Script, Google Sheets Backend, HTML5/CSS3/Tailwind CSS, Modern JavaScript, Mobile-First UI/UX, CRUD Systems, Thermal Receipt Printing (58/80mm)."
+                    },
+                    {
+                        category: "AI Automation & Orchestration",
+                        items: "Prompt Engineering, Gemini Multimodal, Claude Render Pipeline, ElevenLabs Voice Script Structuring, Google Flow Visual Consistency."
+                    },
+                    {
+                        category: "Administration & Finance",
+                        items: "Institutional Accounting & Finance, Multi-Channel Inventory Control, Consignment Stock & Sales Reconciliation, Operational Reporting."
+                    }
+                ],
+                education: [
+                    {
+                        degree: "Vocational High School — Institutional Accounting and Finance",
+                        school: "SMK (Business and Management Major)",
+                        year: "Graduated"
+                    }
+                ],
+                activities: [
+                    "Independent developer of custom SME digitalization tools and AI workflow automation.",
+                    "Actively studying public administration, policy analysis, and Indonesian Civil Service (ASN/CPNS) competencies."
+                ]
+            }
+        };
+
+        // Simpan salinan awal untuk fitur reset & muat data tambahan pengguna dari localStorage / embedded config
+        const defaultCvTranslations = JSON.parse(JSON.stringify(cvTranslations));
+        if (EMBEDDED_CV_CONFIG?.cvTranslations) {
+            Object.assign(cvTranslations.id, EMBEDDED_CV_CONFIG.cvTranslations.id);
+            Object.assign(cvTranslations.en, EMBEDDED_CV_CONFIG.cvTranslations.en);
+        } else {
+            try {
+                const savedCvData = localStorage.getItem(CV_DATA_STORAGE_KEY);
+                if (savedCvData) {
+                    const parsed = JSON.parse(savedCvData);
+                    if (parsed.id && parsed.en) {
+                        Object.assign(cvTranslations.id, parsed.id);
+                        Object.assign(cvTranslations.en, parsed.en);
+                    }
+                }
+            } catch (e) {}
+        }
+
+        function saveCvDataToStorage() {
+            try {
+                localStorage.setItem(CV_DATA_STORAGE_KEY, JSON.stringify(cvTranslations));
+            } catch (e) {}
+        }
+
+        // =========================================================================
+        // 3. HELPER FOTO PROFIL DINAMIS
+        // =========================================================================
+        function renderAvatarHTML(sizeClass = "w-20 h-20", borderClass = "border-2 border-emerald-500/40", bgClass = "bg-slate-800 text-emerald-400") {
+            if (photoStyle === 'hidden') return '';
+            const radiusClass = photoStyle === 'circle' ? 'rounded-full' : 'rounded-2xl';
+            if (uploadedPhotoDataUrl) {
+                return `<img src="${uploadedPhotoDataUrl}" alt="Foto Profil Reizal Ubaidillah" class="${sizeClass} ${radiusClass} object-cover ${borderClass} shrink-0 shadow-sm">`;
+            }
+            return `<div class="${sizeClass} ${radiusClass} ${bgClass} ${borderClass} flex items-center justify-center font-display font-extrabold text-xl shrink-0 select-none">RU</div>`;
+        }
+
+        // Upload Foto Handler
+        document.getElementById('photo-upload-input').addEventListener('change', (e) => {
+            const file = e.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                uploadedPhotoDataUrl = ev.target.result;
+                try {
+                    localStorage.setItem(PHOTO_STORAGE_KEY, uploadedPhotoDataUrl);
+                } catch (err) {}
+                if (photoStyle === 'hidden') photoStyle = 'circle';
+                updateShapeButtonsUI();
+                document.getElementById('upload-btn-label').textContent = 'Ganti Foto';
+                document.getElementById('btn-remove-photo').classList.remove('hidden');
+                renderCV();
+                showToast('Foto profil berhasil dipasang ke CV!');
+            };
+            reader.readAsDataURL(file);
+        });
+
+        function removeUploadedPhoto() {
+            uploadedPhotoDataUrl = null;
+            try {
+                localStorage.removeItem(PHOTO_STORAGE_KEY);
+            } catch (e) {}
+            document.getElementById('photo-upload-input').value = '';
+            document.getElementById('upload-btn-label').textContent = 'Upload Foto';
+            document.getElementById('btn-remove-photo').classList.add('hidden');
+            renderCV();
+            showToast('Foto profil dihapus');
+        }
+
+        function setPhotoStyle(style) {
+            photoStyle = style;
+            updateShapeButtonsUI();
+            renderCV();
+        }
+
+        function updateShapeButtonsUI() {
+            ['circle', 'rounded', 'hidden'].forEach(s => {
+                const btn = document.getElementById(`shape-${s}`);
+                if (!btn) return;
+                if (s === photoStyle) {
+                    btn.className = 'px-2 py-1 rounded-md font-bold bg-slate-700 text-white transition-all';
+                } else {
+                    btn.className = 'px-2 py-1 rounded-md font-semibold text-slate-400 hover:text-white transition-all';
+                }
+            });
+        }
+
+        // =========================================================================
+        // 4. RENDERER 8 TEMPLATE CV PROFESIONAL
+        // =========================================================================
+        function renderCV() {
+            const data = cvTranslations[currentLang];
+            const container = document.getElementById('cv-document');
+            let html = '';
+
+            if (currentTemplate === 'executive') {
+                html = renderExecutiveTemplate(data);
+            } else if (currentTemplate === 'sidebar') {
+                html = renderSidebarTemplate(data);
+            } else if (currentTemplate === 'ats') {
+                html = renderAtsTemplate(data);
+            } else if (currentTemplate === 'corporate') {
+                html = renderCorporateTemplate(data);
+            } else if (currentTemplate === 'editorial') {
+                html = renderEditorialTemplate(data);
+            } else if (currentTemplate === 'indigo') {
+                html = renderIndigoTemplate(data);
+            } else if (currentTemplate === 'nordic') {
+                html = renderNordicTemplate(data);
+            } else if (currentTemplate === 'twotone') {
+                html = renderTwoToneTemplate(data);
+            }
+
+            container.innerHTML = html;
+            if (isEditMode) applyEditableAttributes(true);
+            lucide.createIcons();
+        }
+
+        // TEMPLATE 1: EXECUTIVE MODERN
+        function renderExecutiveTemplate(data) {
+            const avatar = renderAvatarHTML("w-20 h-20", "border-2 border-emerald-700/30", "bg-slate-900 text-emerald-400");
+            return `
+                <div class="p-7 sm:p-10">
+                    <header class="border-b-2 border-slate-900 pb-5 mb-6 flex items-center justify-between gap-5">
+                        <div class="flex-1">
+                            <h1 data-editable="true" class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 uppercase">${data.name}</h1>
+                            <p data-editable="true" class="text-emerald-700 font-semibold text-xs sm:text-sm mt-1">${data.headline}</p>
+                            <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 mt-3 text-[11.5px] text-slate-600">
+                                <span class="inline-flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-700"></i> ${contactState.location}</span>
+                                <span class="inline-flex items-center gap-1"><i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-700"></i> ${contactState.wa}</span>
+                                <span class="inline-flex items-center gap-1"><i data-lucide="mail" class="w-3.5 h-3.5 text-emerald-700"></i> ${contactState.email}</span>
+                                <span class="inline-flex items-center gap-1"><i data-lucide="linkedin" class="w-3.5 h-3.5 text-emerald-700"></i> ${contactState.linkedin}</span>
+                                <span class="inline-flex items-center gap-1"><i data-lucide="globe" class="w-3.5 h-3.5 text-emerald-700"></i> ${contactState.portfolio}</span>
+                            </div>
+                        </div>
+                        ${avatar}
+                    </header>
+
+                    <section class="mb-6">
+                        <h2 class="font-display text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-200 pb-1.5 mb-2.5 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-600"></span><span>${data.labels.summary}</span>
+                        </h2>
+                        <p data-editable="true" class="text-[12.5px] leading-relaxed text-slate-700 text-justify">${data.summary}</p>
+                    </section>
+
+                    <section class="mb-6">
+                        <h2 class="font-display text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-200 pb-1.5 mb-3 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-600"></span><span>${data.labels.experience}</span>
+                        </h2>
+                        <div class="space-y-4">
+                            ${data.experiences.map(exp => `
+                                <article>
+                                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                        <h3 data-editable="true" class="font-bold text-[13.5px] text-slate-900">${exp.role}</h3>
+                                        <span data-editable="true" class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">${exp.period}</span>
+                                    </div>
+                                    <p data-editable="true" class="text-[11.5px] font-medium text-slate-500 mb-1.5">${exp.org}</p>
+                                    <ul class="list-disc pl-4 space-y-1 text-[12px] text-slate-700 leading-relaxed">
+                                        ${exp.bullets.map(b => `<li data-editable="true">${b}</li>`).join('')}
+                                    </ul>
+                                </article>
+                            `).join('')}
+                        </div>
+                    </section>
+
+                    <section class="mb-6">
+                        <h2 class="font-display text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-200 pb-1.5 mb-2.5 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-600"></span><span>${data.labels.skills}</span>
+                        </h2>
+                        <div class="grid sm:grid-cols-3 gap-3">
+                            ${data.skills.map(sk => `
+                                <div class="p-3 rounded-lg bg-slate-50 border border-slate-200/80">
+                                    <h3 data-editable="true" class="font-bold text-[11.5px] text-slate-900 mb-1">${sk.category}</h3>
+                                    <p data-editable="true" class="text-[11px] text-slate-600 leading-relaxed">${sk.items}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </section>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-200 pb-1.5 mb-2.5 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-emerald-600"></span><span>${data.labels.education}</span>
+                            </h2>
+                            <div class="space-y-2.5">
+                                ${data.education.map(edu => `
+                                    <div>
+                                        <h3 data-editable="true" class="font-bold text-[12.5px] text-slate-900">${edu.degree}</h3>
+                                        <p data-editable="true" class="text-[11.5px] text-slate-600">${edu.school} • <span class="text-emerald-700 font-semibold">${edu.year}</span></p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </section>
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-200 pb-1.5 mb-2.5 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-emerald-600"></span><span>${data.labels.activities}</span>
+                            </h2>
+                            <ul class="list-disc pl-4 space-y-1 text-[11.5px] text-slate-700 leading-relaxed">
+                                ${data.activities.map(act => `<li data-editable="true">${act}</li>`).join('')}
+                            </ul>
+                        </section>
+                    </div>
+                </div>
+            `;
+        }
+
+        // TEMPLATE 2: SIDEBAR KREATIF & TECH
+        function renderSidebarTemplate(data) {
+            const avatar = renderAvatarHTML("w-24 h-24 mx-auto", "border-2 border-emerald-400/60", "bg-slate-800 text-emerald-400");
+            return `
+                <div class="grid grid-cols-12 min-h-[297mm]">
+                    <aside class="col-span-4 bg-slate-900 text-slate-100 p-6 flex flex-col justify-between">
+                        <div class="space-y-6">
+                            <div class="text-center">
+                                ${avatar ? `<div class="mb-4">${avatar}</div>` : ''}
+                                <h1 data-editable="true" class="font-display text-lg font-extrabold tracking-tight text-white uppercase leading-snug">${data.name}</h1>
+                                <p data-editable="true" class="text-emerald-400 text-[11px] font-medium mt-1.5 leading-relaxed">${data.headline}</p>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-800">
+                                <h2 class="font-display text-[10.5px] font-bold uppercase tracking-widest text-emerald-400 mb-2.5">${data.labels.contact}</h2>
+                                <ul class="space-y-2 text-[11px] text-slate-300 break-all">
+                                    <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5"></i><span>${contactState.location}</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5"></i><span>${contactState.wa}</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="mail" class="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5"></i><span>${contactState.email}</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="linkedin" class="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5"></i><span>${contactState.linkedin}</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="globe" class="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5"></i><span>${contactState.portfolio}</span></li>
+                                </ul>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-800">
+                                <h2 class="font-display text-[10.5px] font-bold uppercase tracking-widest text-emerald-400 mb-2.5">${data.labels.skills}</h2>
+                                <div class="space-y-3">
+                                    ${data.skills.map(sk => `
+                                        <div>
+                                            <h3 data-editable="true" class="font-bold text-[11px] text-white mb-0.5">${sk.category}</h3>
+                                            <p data-editable="true" class="text-[10.5px] text-slate-400 leading-relaxed">${sk.items}</p>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-800">
+                                <h2 class="font-display text-[10.5px] font-bold uppercase tracking-widest text-emerald-400 mb-2">${data.labels.education}</h2>
+                                ${data.education.map(edu => `
+                                    <div class="mb-2">
+                                        <h3 data-editable="true" class="font-bold text-[11px] text-white">${edu.degree}</h3>
+                                        <p data-editable="true" class="text-[10.5px] text-slate-400">${edu.school} (${edu.year})</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    </aside>
+
+                    <div class="col-span-8 p-7 bg-white space-y-6">
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-slate-900 border-b-2 border-emerald-600 pb-1 mb-2.5">${data.labels.summary}</h2>
+                            <p data-editable="true" class="text-[12px] leading-relaxed text-slate-700 text-justify">${data.summary}</p>
+                        </section>
+
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-slate-900 border-b-2 border-emerald-600 pb-1 mb-3">${data.labels.experience}</h2>
+                            <div class="space-y-4">
+                                ${data.experiences.map(exp => `
+                                    <article>
+                                        <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                            <h3 data-editable="true" class="font-bold text-[13px] text-slate-900">${exp.role}</h3>
+                                            <span data-editable="true" class="text-[10.5px] font-bold text-emerald-700">${exp.period}</span>
+                                        </div>
+                                        <p data-editable="true" class="text-[11px] font-medium text-slate-500 mb-1.5">${exp.org}</p>
+                                        <ul class="list-disc pl-4 space-y-1 text-[11.5px] text-slate-700 leading-relaxed">
+                                            ${exp.bullets.map(b => `<li data-editable="true">${b}</li>`).join('')}
+                                        </ul>
+                                    </article>
+                                `).join('')}
+                            </div>
+                        </section>
+
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-slate-900 border-b-2 border-emerald-600 pb-1 mb-2.5">${data.labels.activities}</h2>
+                            <ul class="list-disc pl-4 space-y-1 text-[11.5px] text-slate-700 leading-relaxed">
+                                ${data.activities.map(act => `<li data-editable="true">${act}</li>`).join('')}
+                            </ul>
+                        </section>
+                    </div>
+                </div>
+            `;
+        }
+
+        // TEMPLATE 3: MINIMALIST ATS-FRIENDLY
+        function renderAtsTemplate(data) {
+            return `
+                <div class="p-8 sm:p-11 font-sans text-slate-900">
+                    <header class="text-center border-b border-slate-400 pb-4 mb-5">
+                        <h1 data-editable="true" class="text-2xl font-bold tracking-wide uppercase">${data.name}</h1>
+                        <p data-editable="true" class="text-xs font-medium text-slate-700 mt-1">${data.headline}</p>
+                        <p class="text-[11px] text-slate-600 mt-2">
+                            ${contactState.location} | ${contactState.wa} | ${contactState.email} | ${contactState.linkedin} | ${contactState.portfolio}
+                        </p>
+                    </header>
+
+                    <section class="mb-5">
+                        <h2 class="text-xs font-bold uppercase tracking-wider border-b border-slate-300 pb-1 mb-2">${data.labels.summary}</h2>
+                        <p data-editable="true" class="text-[12px] leading-relaxed text-justify">${data.summary}</p>
+                    </section>
+
+                    <section class="mb-5">
+                        <h2 class="text-xs font-bold uppercase tracking-wider border-b border-slate-300 pb-1 mb-2.5">${data.labels.experience}</h2>
+                        <div class="space-y-3.5">
+                            ${data.experiences.map(exp => `
+                                <article>
+                                    <div class="flex justify-between items-baseline">
+                                        <h3 data-editable="true" class="font-bold text-[12.5px]">${exp.role}</h3>
+                                        <span data-editable="true" class="text-[11px] font-semibold">${exp.period}</span>
+                                    </div>
+                                    <p data-editable="true" class="text-[11.5px] italic text-slate-700 mb-1">${exp.org}</p>
+                                    <ul class="list-disc pl-5 space-y-0.5 text-[11.5px] leading-relaxed">
+                                        ${exp.bullets.map(b => `<li data-editable="true">${b}</li>`).join('')}
+                                    </ul>
+                                </article>
+                            `).join('')}
+                        </div>
+                    </section>
+
+                    <section class="mb-5">
+                        <h2 class="text-xs font-bold uppercase tracking-wider border-b border-slate-300 pb-1 mb-2">${data.labels.skills}</h2>
+                        <div class="space-y-1 text-[11.5px]">
+                            ${data.skills.map(sk => `
+                                <p><strong data-editable="true">${sk.category}:</strong> <span data-editable="true">${sk.items}</span></p>
+                            `).join('')}
+                        </div>
+                    </section>
+
+                    <section class="mb-5">
+                        <h2 class="text-xs font-bold uppercase tracking-wider border-b border-slate-300 pb-1 mb-2">${data.labels.education}</h2>
+                        ${data.education.map(edu => `
+                            <div class="flex justify-between text-[12px]">
+                                <span><strong data-editable="true">${edu.degree}</strong> — <span data-editable="true">${edu.school}</span></span>
+                                <span data-editable="true" class="font-semibold">${edu.year}</span>
+                            </div>
+                        `).join('')}
+                    </section>
+
+                    <section>
+                        <h2 class="text-xs font-bold uppercase tracking-wider border-b border-slate-300 pb-1 mb-2">${data.labels.activities}</h2>
+                        <ul class="list-disc pl-5 space-y-0.5 text-[11.5px]">
+                            ${data.activities.map(act => `<li data-editable="true">${act}</li>`).join('')}
+                        </ul>
+                    </section>
+                </div>
+            `;
+        }
+
+        // TEMPLATE 4: CORPORATE ACCENT GOLD
+        function renderCorporateTemplate(data) {
+            const avatar = renderAvatarHTML("w-20 h-20", "border-2 border-amber-400", "bg-slate-800 text-amber-400");
+            return `
+                <div>
+                    <header class="bg-slate-900 text-white px-8 py-7 border-b-4 border-amber-500 flex items-center justify-between gap-5">
+                        <div>
+                            <h1 data-editable="true" class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight uppercase">${data.name}</h1>
+                            <p data-editable="true" class="text-amber-400 font-semibold text-xs sm:text-sm mt-1">${data.headline}</p>
+                            <div class="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-[11px] text-slate-300">
+                                <span>${contactState.location}</span> •
+                                <span>${contactState.wa}</span> •
+                                <span>${contactState.email}</span> •
+                                <span>${contactState.portfolio}</span>
+                            </div>
+                        </div>
+                        ${avatar}
+                    </header>
+
+                    <div class="p-8 space-y-6">
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 mb-2">${data.labels.summary}</h2>
+                            <p data-editable="true" class="text-[12.5px] leading-relaxed text-slate-700 text-justify bg-amber-50/40 p-3.5 rounded-xl border border-amber-200/60">${data.summary}</p>
+                        </section>
+
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 border-b border-amber-200 pb-1 mb-3">${data.labels.experience}</h2>
+                            <div class="space-y-4">
+                                ${data.experiences.map(exp => `
+                                    <article class="pl-3.5 border-l-2 border-amber-500">
+                                        <div class="flex flex-wrap justify-between items-baseline gap-2">
+                                            <h3 data-editable="true" class="font-bold text-[13.5px] text-slate-900">${exp.role}</h3>
+                                            <span data-editable="true" class="text-[11px] font-bold text-amber-700">${exp.period}</span>
+                                        </div>
+                                        <p data-editable="true" class="text-[11.5px] text-slate-500 font-medium mb-1.5">${exp.org}</p>
+                                        <ul class="list-disc pl-4 space-y-1 text-[12px] text-slate-700 leading-relaxed">
+                                            ${exp.bullets.map(b => `<li data-editable="true">${b}</li>`).join('')}
+                                        </ul>
+                                    </article>
+                                `).join('')}
+                            </div>
+                        </section>
+
+                        <div class="grid sm:grid-cols-2 gap-6 pt-2">
+                            <section>
+                                <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 border-b border-amber-200 pb-1 mb-2.5">${data.labels.skills}</h2>
+                                <div class="space-y-2">
+                                    ${data.skills.map(sk => `
+                                        <div>
+                                            <h3 data-editable="true" class="font-bold text-[11.5px] text-slate-900">${sk.category}</h3>
+                                            <p data-editable="true" class="text-[11px] text-slate-600 leading-relaxed">${sk.items}</p>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </section>
+                            <div class="space-y-5">
+                                <section>
+                                    <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 border-b border-amber-200 pb-1 mb-2">${data.labels.education}</h2>
+                                    ${data.education.map(edu => `
+                                        <div class="mb-2">
+                                            <h3 data-editable="true" class="font-bold text-[12px] text-slate-900">${edu.degree}</h3>
+                                            <p data-editable="true" class="text-[11px] text-slate-600">${edu.school} (${edu.year})</p>
+                                        </div>
+                                    `).join('')}
+                                </section>
+                                <section>
+                                    <h2 class="font-display text-xs font-bold uppercase tracking-widest text-amber-700 border-b border-amber-200 pb-1 mb-2">${data.labels.activities}</h2>
+                                    <ul class="list-disc pl-4 space-y-1 text-[11.5px] text-slate-700">
+                                        ${data.activities.map(act => `<li data-editable="true">${act}</li>`).join('')}
+                                    </ul>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // TEMPLATE 5: SPLIT EDITORIAL (WARM IVORY & CHARCOAL)
+        function renderEditorialTemplate(data) {
+            const avatar = renderAvatarHTML("w-20 h-20", "border-2 border-stone-900", "bg-stone-900 text-amber-300");
+            return `
+                <div class="bg-[#faf8f5] min-h-[297mm] p-8 sm:p-10 text-stone-800">
+                    <header class="border-y-2 border-stone-900 py-5 mb-7 flex items-center justify-between gap-6">
+                        <div>
+                            <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-stone-500 mb-1">CURRICULUM VITAE</p>
+                            <h1 data-editable="true" class="font-display text-3xl font-extrabold tracking-tight text-stone-900 uppercase">${data.name}</h1>
+                            <p data-editable="true" class="text-xs sm:text-sm font-semibold text-amber-800 mt-1">${data.headline}</p>
+                        </div>
+                        ${avatar}
+                    </header>
+
+                    <div class="grid grid-cols-12 gap-7">
+                        <div class="col-span-8 space-y-6 pr-3 border-r border-stone-300">
+                            <section>
+                                <h2 class="font-display text-xs font-extrabold uppercase tracking-widest text-stone-900 mb-2">${data.labels.summary}</h2>
+                                <p data-editable="true" class="text-[12px] leading-relaxed text-stone-700 text-justify">${data.summary}</p>
+                            </section>
+
+                            <section>
+                                <h2 class="font-display text-xs font-extrabold uppercase tracking-widest text-stone-900 mb-3">${data.labels.experience}</h2>
+                                <div class="space-y-4">
+                                    ${data.experiences.map(exp => `
+                                        <article>
+                                            <div class="flex justify-between items-baseline gap-2">
+                                                <h3 data-editable="true" class="font-bold text-[13px] text-stone-900">${exp.role}</h3>
+                                                <span data-editable="true" class="text-[10.5px] font-bold text-stone-600">${exp.period}</span>
+                                            </div>
+                                            <p data-editable="true" class="text-[11px] italic text-amber-800 mb-1.5">${exp.org}</p>
+                                            <ul class="list-disc pl-4 space-y-1 text-[11.5px] text-stone-700 leading-relaxed">
+                                                ${exp.bullets.map(b => `<li data-editable="true">${b}</li>`).join('')}
+                                            </ul>
+                                        </article>
+                                    `).join('')}
+                                </div>
+                            </section>
+                        </div>
+
+                        <div class="col-span-4 space-y-6">
+                            <section>
+                                <h2 class="font-display text-xs font-extrabold uppercase tracking-widest text-stone-900 border-b border-stone-300 pb-1 mb-2.5">${data.labels.contact}</h2>
+                                <ul class="space-y-1.5 text-[11px] text-stone-700 break-all">
+                                    <li><strong>Lokasi:</strong> ${contactState.location}</li>
+                                    <li><strong>WA:</strong> ${contactState.wa}</li>
+                                    <li><strong>Email:</strong> ${contactState.email}</li>
+                                    <li><strong>LinkedIn:</strong> ${contactState.linkedin}</li>
+                                    <li><strong>Web:</strong> ${contactState.portfolio}</li>
+                                </ul>
+                            </section>
+
+                            <section>
+                                <h2 class="font-display text-xs font-extrabold uppercase tracking-widest text-stone-900 border-b border-stone-300 pb-1 mb-2.5">${data.labels.skills}</h2>
+                                <div class="space-y-3">
+                                    ${data.skills.map(sk => `
+                                        <div>
+                                            <h3 data-editable="true" class="font-bold text-[11px] text-stone-900">${sk.category}</h3>
+                                            <p data-editable="true" class="text-[10.5px] text-stone-600 leading-relaxed">${sk.items}</p>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </section>
+
+                            <section>
+                                <h2 class="font-display text-xs font-extrabold uppercase tracking-widest text-stone-900 border-b border-stone-300 pb-1 mb-2">${data.labels.education}</h2>
+                                ${data.education.map(edu => `
+                                    <div class="mb-2">
+                                        <h3 data-editable="true" class="font-bold text-[11.5px] text-stone-900">${edu.degree}</h3>
+                                        <p data-editable="true" class="text-[10.5px] text-stone-600">${edu.school} (${edu.year})</p>
+                                    </div>
+                                `).join('')}
+                            </section>
+
+                            <section>
+                                <h2 class="font-display text-xs font-extrabold uppercase tracking-widest text-stone-900 border-b border-stone-300 pb-1 mb-2">${data.labels.activities}</h2>
+                                <ul class="list-disc pl-4 space-y-1 text-[11px] text-stone-700">
+                                    ${data.activities.map(act => `<li data-editable="true">${act}</li>`).join('')}
+                                </ul>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // TEMPLATE 6: ROYAL INDIGO MODULAR
+        function renderIndigoTemplate(data) {
+            const avatar = renderAvatarHTML("w-20 h-20", "border-2 border-indigo-300", "bg-indigo-950 text-indigo-200");
+            return `
+                <div>
+                    <header class="bg-gradient-to-r from-indigo-950 via-indigo-900 to-slate-900 text-white px-8 py-7 flex items-center justify-between gap-5">
+                        <div>
+                            <h1 data-editable="true" class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight uppercase">${data.name}</h1>
+                            <p data-editable="true" class="text-indigo-200 font-medium text-xs sm:text-sm mt-1">${data.headline}</p>
+                            <div class="flex flex-wrap gap-3 mt-3 text-[11px] text-indigo-100/90">
+                                <span>${contactState.location}</span> •
+                                <span>${contactState.wa}</span> •
+                                <span>${contactState.email}</span> •
+                                <span>${contactState.portfolio}</span>
+                            </div>
+                        </div>
+                        ${avatar}
+                    </header>
+
+                    <div class="p-8 space-y-5">
+                        <section class="p-4 rounded-2xl bg-indigo-50/50 border border-indigo-100">
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-indigo-900 mb-1.5">${data.labels.summary}</h2>
+                            <p data-editable="true" class="text-[12px] leading-relaxed text-slate-700 text-justify">${data.summary}</p>
+                        </section>
+
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-indigo-900 mb-2.5">${data.labels.experience}</h2>
+                            <div class="grid sm:grid-cols-2 gap-3.5">
+                                ${data.experiences.map(exp => `
+                                    <article class="p-3.5 rounded-xl border border-slate-200 bg-white">
+                                        <span data-editable="true" class="inline-block text-[10px] font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded mb-1">${exp.period}</span>
+                                        <h3 data-editable="true" class="font-bold text-[12.5px] text-slate-900 leading-snug">${exp.role}</h3>
+                                        <p data-editable="true" class="text-[11px] text-slate-500 mb-1.5">${exp.org}</p>
+                                        <ul class="list-disc pl-4 space-y-1 text-[11px] text-slate-700 leading-relaxed">
+                                            ${exp.bullets.map(b => `<li data-editable="true">${b}</li>`).join('')}
+                                        </ul>
+                                    </article>
+                                `).join('')}
+                            </div>
+                        </section>
+
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-indigo-900 mb-2">${data.labels.skills}</h2>
+                            <div class="grid sm:grid-cols-3 gap-3">
+                                ${data.skills.map(sk => `
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                                        <h3 data-editable="true" class="font-bold text-[11px] text-indigo-950 mb-1">${sk.category}</h3>
+                                        <p data-editable="true" class="text-[10.5px] text-slate-600 leading-relaxed">${sk.items}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </section>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <section class="p-3.5 rounded-xl border border-slate-200">
+                                <h2 class="font-display text-xs font-bold uppercase tracking-widest text-indigo-900 mb-1.5">${data.labels.education}</h2>
+                                ${data.education.map(edu => `
+                                    <h3 data-editable="true" class="font-bold text-[12px] text-slate-900">${edu.degree}</h3>
+                                    <p data-editable="true" class="text-[11px] text-slate-600">${edu.school} • ${edu.year}</p>
+                                `).join('')}
+                            </section>
+                            <section class="p-3.5 rounded-xl border border-slate-200">
+                                <h2 class="font-display text-xs font-bold uppercase tracking-widest text-indigo-900 mb-1.5">${data.labels.activities}</h2>
+                                <ul class="list-disc pl-4 space-y-1 text-[11px] text-slate-700">
+                                    ${data.activities.map(act => `<li data-editable="true">${act}</li>`).join('')}
+                                </ul>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // TEMPLATE 7: NORDIC TIMELINE
+        function renderNordicTemplate(data) {
+            const avatar = renderAvatarHTML("w-18 h-18", "border border-slate-300", "bg-slate-100 text-slate-800");
+            return `
+                <div class="p-8 sm:p-10 text-slate-800">
+                    <header class="flex items-center justify-between gap-5 pb-6 border-b border-slate-200 mb-6">
+                        <div>
+                            <h1 data-editable="true" class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">${data.name}</h1>
+                            <p data-editable="true" class="text-teal-700 font-medium text-xs sm:text-sm mt-1">${data.headline}</p>
+                            <div class="flex flex-wrap gap-x-3 gap-y-1 mt-2.5 text-[11px] text-slate-500">
+                                <span>${contactState.location}</span>
+                                <span>•</span><span>${contactState.wa}</span>
+                                <span>•</span><span>${contactState.email}</span>
+                                <span>•</span><span>${contactState.linkedin}</span>
+                            </div>
+                        </div>
+                        ${avatar}
+                    </header>
+
+                    <section class="mb-6">
+                        <h2 class="text-[11px] font-bold uppercase tracking-[0.2em] text-teal-700 mb-2">${data.labels.summary}</h2>
+                        <p data-editable="true" class="text-[12px] leading-relaxed text-slate-600 text-justify">${data.summary}</p>
+                    </section>
+
+                    <section class="mb-6">
+                        <h2 class="text-[11px] font-bold uppercase tracking-[0.2em] text-teal-700 mb-3">${data.labels.experience}</h2>
+                        <div class="relative border-l-2 border-teal-600/30 ml-2 pl-5 space-y-4">
+                            ${data.experiences.map(exp => `
+                                <article class="relative">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-teal-600 absolute -left-[26px] top-1.5 ring-4 ring-white"></span>
+                                    <div class="flex flex-wrap justify-between items-baseline gap-2">
+                                        <h3 data-editable="true" class="font-bold text-[13px] text-slate-900">${exp.role}</h3>
+                                        <span data-editable="true" class="text-[11px] font-semibold text-teal-700">${exp.period}</span>
+                                    </div>
+                                    <p data-editable="true" class="text-[11px] text-slate-500 mb-1">${exp.org}</p>
+                                    <ul class="list-disc pl-4 space-y-1 text-[11.5px] text-slate-600 leading-relaxed">
+                                        ${exp.bullets.map(b => `<li data-editable="true">${b}</li>`).join('')}
+                                    </ul>
+                                </article>
+                            `).join('')}
+                        </div>
+                    </section>
+
+                    <div class="grid sm:grid-cols-12 gap-6 pt-2 border-t border-slate-200">
+                        <section class="sm:col-span-7">
+                            <h2 class="text-[11px] font-bold uppercase tracking-[0.2em] text-teal-700 mb-2.5">${data.labels.skills}</h2>
+                            <div class="space-y-2">
+                                ${data.skills.map(sk => `
+                                    <div>
+                                        <h3 data-editable="true" class="font-bold text-[11.5px] text-slate-900">${sk.category}</h3>
+                                        <p data-editable="true" class="text-[11px] text-slate-600">${sk.items}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </section>
+                        <section class="sm:col-span-5 space-y-4">
+                            <div>
+                                <h2 class="text-[11px] font-bold uppercase tracking-[0.2em] text-teal-700 mb-2">${data.labels.education}</h2>
+                                ${data.education.map(edu => `
+                                    <h3 data-editable="true" class="font-bold text-[12px] text-slate-900">${edu.degree}</h3>
+                                    <p data-editable="true" class="text-[11px] text-slate-600">${edu.school} (${edu.year})</p>
+                                `).join('')}
+                            </div>
+                            <div>
+                                <h2 class="text-[11px] font-bold uppercase tracking-[0.2em] text-teal-700 mb-2">${data.labels.activities}</h2>
+                                <ul class="list-disc pl-4 space-y-1 text-[11px] text-slate-600">
+                                    ${data.activities.map(act => `<li data-editable="true">${act}</li>`).join('')}
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            `;
+        }
+
+        // TEMPLATE 8: COMPACT TWO-TONE (RIGHT TEAL SIDEBAR)
+        function renderTwoToneTemplate(data) {
+            const avatar = renderAvatarHTML("w-24 h-24 mx-auto", "border-2 border-teal-300/60", "bg-teal-900 text-teal-200");
+            return `
+                <div class="grid grid-cols-12 min-h-[297mm]">
+                    <div class="col-span-8 p-7 bg-white space-y-5">
+                        <header class="border-b-2 border-teal-800 pb-4">
+                            <h1 data-editable="true" class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 uppercase tracking-tight">${data.name}</h1>
+                            <p data-editable="true" class="text-teal-800 font-semibold text-xs sm:text-sm mt-1">${data.headline}</p>
+                        </header>
+
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-teal-900 mb-1.5">${data.labels.summary}</h2>
+                            <p data-editable="true" class="text-[11.5px] leading-relaxed text-slate-700 text-justify">${data.summary}</p>
+                        </section>
+
+                        <section>
+                            <h2 class="font-display text-xs font-bold uppercase tracking-widest text-teal-900 mb-2.5">${data.labels.experience}</h2>
+                            <div class="space-y-3.5">
+                                ${data.experiences.map(exp => `
+                                    <article>
+                                        <div class="flex justify-between items-baseline gap-2">
+                                            <h3 data-editable="true" class="font-bold text-[12.5px] text-slate-900">${exp.role}</h3>
+                                            <span data-editable="true" class="text-[10.5px] font-bold text-teal-800">${exp.period}</span>
+                                        </div>
+                                        <p data-editable="true" class="text-[11px] text-slate-500 mb-1">${exp.org}</p>
+                                        <ul class="list-disc pl-4 space-y-0.5 text-[11px] text-slate-700 leading-relaxed">
+                                            ${exp.bullets.map(b => `<li data-editable="true">${b}</li>`).join('')}
+                                        </ul>
+                                    </article>
+                                `).join('')}
+                            </div>
+                        </section>
+                    </div>
+
+                    <aside class="col-span-4 bg-teal-950 text-teal-50 p-6 space-y-6">
+                        ${avatar ? `<div class="pt-1">${avatar}</div>` : ''}
+
+                        <div>
+                            <h2 class="font-display text-[10.5px] font-bold uppercase tracking-widest text-teal-300 border-b border-teal-800 pb-1 mb-2.5">${data.labels.contact}</h2>
+                            <ul class="space-y-2 text-[10.5px] text-teal-100 break-all">
+                                <li>${contactState.location}</li>
+                                <li>${contactState.wa}</li>
+                                <li>${contactState.email}</li>
+                                <li>${contactState.linkedin}</li>
+                                <li>${contactState.portfolio}</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h2 class="font-display text-[10.5px] font-bold uppercase tracking-widest text-teal-300 border-b border-teal-800 pb-1 mb-2.5">${data.labels.skills}</h2>
+                            <div class="space-y-2.5">
+                                ${data.skills.map(sk => `
+                                    <div>
+                                        <h3 data-editable="true" class="font-bold text-[11px] text-white">${sk.category}</h3>
+                                        <p data-editable="true" class="text-[10px] text-teal-200/85 leading-relaxed">${sk.items}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+
+                        <div>
+                            <h2 class="font-display text-[10.5px] font-bold uppercase tracking-widest text-teal-300 border-b border-teal-800 pb-1 mb-2">${data.labels.education}</h2>
+                            ${data.education.map(edu => `
+                                <h3 data-editable="true" class="font-bold text-[11px] text-white">${edu.degree}</h3>
+                                <p data-editable="true" class="text-[10px] text-teal-200/85">${edu.school} (${edu.year})</p>
+                            `).join('')}
+                        </div>
+
+                        <div>
+                            <h2 class="font-display text-[10.5px] font-bold uppercase tracking-widest text-teal-300 border-b border-teal-800 pb-1 mb-2">${data.labels.activities}</h2>
+                            <ul class="list-disc pl-4 space-y-1 text-[10px] text-teal-100/90 leading-relaxed">
+                                ${data.activities.map(act => `<li data-editable="true">${act}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            `;
+        }
+
+        // =========================================================================
+        // 5. KONTROL BAHASA, TEMPLATE & MODE EDIT
+        // =========================================================================
+        function setLanguage(lang) {
+            currentLang = lang;
+            const btnId = document.getElementById('btn-lang-id');
+            const btnEn = document.getElementById('btn-lang-en');
+
+            if (lang === 'id') {
+                btnId.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white transition-all';
+                btnEn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-all';
+            } else {
+                btnEn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white transition-all';
+                btnId.className = 'px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-all';
+            }
+
+            renderCV();
+            showToast(lang === 'id' ? 'Bahasa CV: Indonesia' : 'CV Language: English');
+        }
+
+        function setTemplate(tpl) {
+            currentTemplate = tpl;
+            document.querySelectorAll('.tpl-btn').forEach(btn => {
+                if (btn.dataset.tpl === tpl) {
+                    btn.className = 'tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-emerald-600 text-white transition-all';
+                } else {
+                    btn.className = 'tpl-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition-all';
+                }
+            });
+            renderCV();
+        }
+
+        function applyEditableAttributes(enable) {
+            document.querySelectorAll('[data-editable="true"]').forEach(el => {
+                el.contentEditable = enable ? 'true' : 'false';
+                if (enable) el.setAttribute('spellcheck', 'false');
+            });
+        }
+
+        function toggleEditMode() {
+            isEditMode = !isEditMode;
+            const doc = document.getElementById('cv-document');
+            const btn = document.getElementById('btn-edit-mode');
+            const label = document.getElementById('edit-btn-label');
+            const banner = document.getElementById('edit-banner');
+
+            applyEditableAttributes(isEditMode);
+
+            if (isEditMode) {
+                doc.classList.add('edit-mode-active');
+                btn.classList.replace('bg-slate-800', 'bg-amber-500/20');
+                btn.classList.replace('border-slate-700', 'border-amber-500/50');
+                label.textContent = 'Mode Edit: ON';
+                banner.classList.remove('hidden');
+                showToast('Mode Edit Aktif — Klik teks di CV untuk mengedit');
+            } else {
+                doc.classList.remove('edit-mode-active');
+                btn.classList.replace('bg-amber-500/20', 'bg-slate-800');
+                btn.classList.replace('border-amber-500/50', 'border-slate-700');
+                label.textContent = 'Mode Edit: OFF';
+                banner.classList.add('hidden');
+                showToast('Perubahan teks disimpan di tampilan');
+            }
+        }
+
+        function resetCurrentContent() {
+            Object.assign(cvTranslations.id, JSON.parse(JSON.stringify(defaultCvTranslations.id)));
+            Object.assign(cvTranslations.en, JSON.parse(JSON.stringify(defaultCvTranslations.en)));
+            try {
+                localStorage.removeItem(CV_DATA_STORAGE_KEY);
+            } catch (e) {}
+            renderCV();
+            showToast('Teks & data tambahan CV dikembalikan ke versi awal');
+        }
+
+        // =========================================================================
+        // 6B. ASISTEN AI GENERATOR KONTEN CV (GEMINI API)
+        // =========================================================================
+        function openAiModal() {
+            lastAiGeneratedResult = null;
+            document.getElementById('ai-preview-box').classList.add('hidden');
+            document.getElementById('ai-error-box').classList.add('hidden');
+            document.getElementById('btn-apply-ai').classList.add('hidden');
+            document.getElementById('ai-cv-modal').classList.remove('hidden');
+            document.getElementById('ai-cv-modal').classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function closeAiModal() {
+            document.getElementById('ai-cv-modal').classList.add('hidden');
+            document.getElementById('ai-cv-modal').classList.remove('flex');
+        }
+
+        function updateAiPlaceholder() {
+            const type = document.getElementById('ai-section-type').value;
+            const textarea = document.getElementById('ai-user-notes');
+            const placeholders = {
+                experience: "Contoh: Baru selesai bikin aplikasi kasir warung kopi pakai Google Sheets, bisa hitung HPP otomatis, cetak struk bluetooth, dan rekap laba rugi harian (Mei 2026 - Sekarang).",
+                skill: "Contoh: Kategori Analisis Data & Keuangan: Microsoft Excel Lanjutan (Pivot Table, VLOOKUP), Pembukuan UMKM, Audit Kas Harian.",
+                activity: "Contoh: Lulus Pelatihan Digital Entrepreneurship & Otomasi AI untuk UMKM (2026).",
+                education: "Contoh: S1 Akuntansi / Sistem Informasi di Universitas Terbuka (2026 - Sekarang).",
+                summary: "Contoh: Tolong sesuaikan ringkasan profil saya agar menonjol untuk melamar posisi Staff Administrasi Keuangan & Sistem Informasi di perusahaan ritel."
+            };
+            textarea.placeholder = placeholders[type] || "";
+        }
+
+        async function fetchGeminiWithBackoff(url, payload, maxRetries = 4) {
+            let delay = 1000;
+            for (let attempt = 0; attempt <= maxRetries; attempt++) {
+                try {
+                    const response = await fetch(url, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!response.ok) {
+                        if ((response.status === 429 || response.status >= 500) && attempt < maxRetries) {
+                            await new Promise(r => setTimeout(r, delay));
+                            delay *= 2;
+                            continue;
+                        }
+                        throw new Error(`HTTP ${response.status}`);
+                    }
+                    return await response.json();
+                } catch (err) {
+                    if (attempt === maxRetries) throw err;
+                    await new Promise(r => setTimeout(r, delay));
+                    delay *= 2;
+                }
+            }
+        }
+
+        async function generateCvContentWithAI() {
+            const sectionType = document.getElementById('ai-section-type').value;
+            const userNotes = document.getElementById('ai-user-notes').value.trim();
+            const errorBox = document.getElementById('ai-error-box');
+            const previewBox = document.getElementById('ai-preview-box');
+            const previewContent = document.getElementById('ai-preview-content');
+            const genBtn = document.getElementById('btn-generate-ai');
+            const genLabel = document.getElementById('btn-generate-ai-label');
+            const applyBtn = document.getElementById('btn-apply-ai');
+
+            errorBox.classList.add('hidden');
+            if (!userNotes) {
+                errorBox.textContent = 'Silakan tulis catatan singkat terlebih dahulu sebelum menekan Generate.';
+                errorBox.classList.remove('hidden');
+                return;
+            }
+
+            genBtn.disabled = true;
+            genLabel.textContent = 'Menyusun dengan AI...';
+            applyBtn.classList.add('hidden');
+
+            const systemPrompt = `Anda adalah pakar penulisan CV ATS-friendly dan Executive Resume kelas dunia. Tugas Anda adalah mengubah catatan singkat pengguna menjadi konten CV yang sangat profesional, padat, berorientasi pada dampak/hasil (action verbs), dalam DUA bahasa sekaligus: Bahasa Indonesia (id) dan Bahasa Inggris (en).`;
+
+            const userPrompt = `Bagian CV target: "${sectionType}".
+Konteks profil pemilik CV saat ini: Reizal Ubaidillah (Latar belakang Akuntansi & Keuangan Lembaga, Business Systems & AI App Developer, ahli Google Sheets, Google Apps Script, POS Ritel, dan AI Workflow).
+Catatan baru dari pengguna: "${userNotes}"
+
+Kembalikan JSON terstruktur sesuai schema yang diminta:
+- Jika sectionType = "experience": isi field experience_id dan experience_en (role, org, period, dan 2 bullet points profesional).
+- Jika sectionType = "skill": isi field skill_id dan skill_en (category dan items dipisahkan koma).
+- Jika sectionType = "activity": isi field activity_id dan activity_en (1 kalimat pencapaian/sertifikasi).
+- Jika sectionType = "education": isi field education_id dan education_en (degree, school, year).
+- Jika sectionType = "summary": isi field summary_id dan summary_en (paragraf ringkasan profil 3-4 kalimat yang kuat).`;
+
+            const responseSchema = {
+                type: "OBJECT",
+                properties: {
+                    sectionType: { type: "STRING" },
+                    experience_id: {
+                        type: "OBJECT",
+                        properties: {
+                            role: { type: "STRING" },
+                            org: { type: "STRING" },
+                            period: { type: "STRING" },
+                            bullets: { type: "ARRAY", items: { type: "STRING" } }
+                        }
+                    },
+                    experience_en: {
+                        type: "OBJECT",
+                        properties: {
+                            role: { type: "STRING" },
+                            org: { type: "STRING" },
+                            period: { type: "STRING" },
+                            bullets: { type: "ARRAY", items: { type: "STRING" } }
+                        }
+                    },
+                    skill_id: {
+                        type: "OBJECT",
+                        properties: { category: { type: "STRING" }, items: { type: "STRING" } }
+                    },
+                    skill_en: {
+                        type: "OBJECT",
+                        properties: { category: { type: "STRING" }, items: { type: "STRING" } }
+                    },
+                    activity_id: { type: "STRING" },
+                    activity_en: { type: "STRING" },
+                    education_id: {
+                        type: "OBJECT",
+                        properties: { degree: { type: "STRING" }, school: { type: "STRING" }, year: { type: "STRING" } }
+                    },
+                    education_en: {
+                        type: "OBJECT",
+                        properties: { degree: { type: "STRING" }, school: { type: "STRING" }, year: { type: "STRING" } }
+                    },
+                    summary_id: { type: "STRING" },
+                    summary_en: { type: "STRING" }
+                },
+                required: ["sectionType"]
+            };
+
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: userPrompt }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: responseSchema
+                }
+            };
+
+            try {
+                const result = await fetchGeminiWithBackoff(apiUrl, payload);
+                const rawText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+                if (!rawText) throw new Error('Respons AI kosong.');
+
+                const parsed = JSON.parse(rawText);
+                parsed.sectionType = sectionType;
+                lastAiGeneratedResult = parsed;
+
+                // Tampilkan pratinjau hasil sesuai bahasa aktif
+                let previewHtml = '';
+                if (sectionType === 'experience' && parsed.experience_id) {
+                    const item = currentLang === 'id' ? parsed.experience_id : parsed.experience_en;
+                    previewHtml = `
+                        <p class="font-bold text-white">${item.role} <span class="text-emerald-400">(${item.period})</span></p>
+                        <p class="text-slate-400">${item.org}</p>
+                        <ul class="list-disc pl-4 text-slate-300 space-y-0.5">${(item.bullets || []).map(b => `<li>${b}</li>`).join('')}</ul>
+                    `;
+                } else if (sectionType === 'skill' && parsed.skill_id) {
+                    const item = currentLang === 'id' ? parsed.skill_id : parsed.skill_en;
+                    previewHtml = `<p><strong class="text-white">${item.category}:</strong> ${item.items}</p>`;
+                } else if (sectionType === 'activity' && parsed.activity_id) {
+                    previewHtml = `<p>• ${currentLang === 'id' ? parsed.activity_id : parsed.activity_en}</p>`;
+                } else if (sectionType === 'education' && parsed.education_id) {
+                    const item = currentLang === 'id' ? parsed.education_id : parsed.education_en;
+                    previewHtml = `<p class="font-bold text-white">${item.degree}</p><p>${item.school} (${item.year})</p>`;
+                } else if (sectionType === 'summary' && parsed.summary_id) {
+                    previewHtml = `<p class="leading-relaxed">${currentLang === 'id' ? parsed.summary_id : parsed.summary_en}</p>`;
+                }
+
+                previewContent.innerHTML = previewHtml;
+                previewBox.classList.remove('hidden');
+                applyBtn.classList.remove('hidden');
+                lucide.createIcons();
+            } catch (err) {
+                errorBox.textContent = 'Gagal menghubungi AI saat ini. Silakan coba beberapa saat lagi.';
+                errorBox.classList.remove('hidden');
+            } finally {
+                genBtn.disabled = false;
+                genLabel.textContent = 'Generate Ulang';
+            }
+        }
+
+        function applyGeneratedAiContent() {
+            if (!lastAiGeneratedResult) return;
+            const res = lastAiGeneratedResult;
+
+            if (res.sectionType === 'experience' && res.experience_id && res.experience_en) {
+                cvTranslations.id.experiences.unshift(res.experience_id);
+                cvTranslations.en.experiences.unshift(res.experience_en);
+            } else if (res.sectionType === 'skill' && res.skill_id && res.skill_en) {
+                cvTranslations.id.skills.push(res.skill_id);
+                cvTranslations.en.skills.push(res.skill_en);
+            } else if (res.sectionType === 'activity' && res.activity_id && res.activity_en) {
+                cvTranslations.id.activities.unshift(res.activity_id);
+                cvTranslations.en.activities.unshift(res.activity_en);
+            } else if (res.sectionType === 'education' && res.education_id && res.education_en) {
+                cvTranslations.id.education.unshift(res.education_id);
+                cvTranslations.en.education.unshift(res.education_en);
+            } else if (res.sectionType === 'summary' && res.summary_id && res.summary_en) {
+                cvTranslations.id.summary = res.summary_id;
+                cvTranslations.en.summary = res.summary_en;
+            }
+
+            saveCvDataToStorage();
+            renderCV();
+            closeAiModal();
+            document.getElementById('ai-user-notes').value = '';
+            showToast('Konten baru dari AI berhasil ditambahkan ke CV (ID & EN)!');
+        }
+
+        // =========================================================================
+        // 7. EKSPOR HALAMAN WEB CV MANDIRI (.HTML STANDALONE)
+        // =========================================================================
+        function buildStandaloneHTMLString() {
+            const cvElement = document.getElementById('cv-document');
+            if (!cvElement) return null;
+
+            // Kloning konten CV saat ini & bersihkan atribut contentEditable agar bersih saat dibuka publik
+            const clonedCv = cvElement.cloneNode(true);
+            clonedCv.classList.remove('edit-mode-active');
+            clonedCv.querySelectorAll('[contenteditable]').forEach(el => {
+                el.removeAttribute('contenteditable');
+                el.removeAttribute('data-editable');
+            });
+
+            const data = cvTranslations[currentLang];
+            const safeSlug = data.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+            const fileName = `cv-${safeSlug}-${currentTemplate}-${currentLang}.html`;
+
+            const html = `<!DOCTYPE html>
+<html lang="${currentLang}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - ${data.name}</title>
+    <script src="https://cdn.tailwindcss.com"><\/script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    <\/script>
+    <style>
+        body {
+            background-color: #e2e8f0;
+            color: #1e293b;
+            -webkit-font-smoothing: antialiased;
+        }
+        .a4-sheet {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.22);
+        }
+        @page {
+            size: A4 portrait;
+            margin: 10mm 12mm;
+        }
+        @media print {
+            body { background: #ffffff !important; margin: 0 !important; padding: 0 !important; }
+            .no-print { display: none !important; }
+            .a4-sheet {
+                width: 100% !important;
+                max-width: 100% !important;
+                min-height: 297mm !important;
+                margin: 0 !important;
+                box-shadow: none !important;
+            }
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+    </style>
+</head>
+<body class="py-6 sm:py-10 px-3 sm:px-0">
+    <!-- Tombol Cetak Mengambang untuk Pengunjung / HRD -->
+    <div class="no-print fixed bottom-5 right-5 z-50">
+        <button onclick="window.print()"
+            class="px-4 py-2.5 rounded-full bg-slate-900 hover:bg-emerald-600 text-white text-xs font-bold shadow-xl transition-all flex items-center gap-2 cursor-pointer">
+            <span>🖨️ Cetak / Simpan PDF</span>
+        </button>
+    </div>
+
+    <main class="a4-sheet overflow-hidden">
+        ${clonedCv.innerHTML}
+    </main>
+</body>
+</html>`;
+
+            return { html, fileName };
+        }
+
+        function exportStandaloneHTML() {
+            const result = buildStandaloneHTMLString();
+            if (!result) return;
+
+            const blob = new Blob([result.html], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const downloadLink = document.createElement('a');
+            downloadLink.href = url;
+            downloadLink.download = result.fileName;
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            document.body.removeChild(downloadLink);
+            URL.revokeObjectURL(url);
+
+            showToast(`File web ${result.fileName} berhasil diunduh!`);
+        }
+
+        function openStandaloneWebTab() {
+            const result = buildStandaloneHTMLString();
+            if (!result) return;
+
+            const blob = new Blob([result.html], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const newTab = window.open(url, '_blank');
+            if (!newTab) {
+                showToast('Pop-up diblokir browser. Gunakan tombol Download Web (.html).');
+            } else {
+                showToast('CV dibuka sebagai halaman web bersih di tab baru!');
+            }
+        }
+
+        // =========================================================================
+        // 7B. PUBLISH KE GITHUB PAGES (SATU FILE UNTUK PUBLIK & ADMIN ?admin=1)
+        // =========================================================================
+        function exportGitHubIndexHTML() {
+            // Ambil seluruh kode sumber halaman ini dan tanamkan state terbaru ke EMBEDDED_CV_CONFIG
+            const snapshotConfig = {
+                isPublished: true,
+                currentLang,
+                currentTemplate,
+                photoStyle,
+                uploadedPhotoDataUrl,
+                contactState,
+                cvTranslations
+            };
+
+            let fullSource = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            const configMarkerRegex = /\/\*__EMBEDDED_CV_CONFIG__\*\/[\s\S]*?\/\*__END_EMBEDDED_CV_CONFIG__\*\//;
+            fullSource = fullSource.replace(
+                configMarkerRegex,
+                `/*__EMBEDDED_CV_CONFIG__*/ ${JSON.stringify(snapshotConfig)} /*__END_EMBEDDED_CV_CONFIG__*/`
+            );
+
+            const blob = new Blob([fullSource], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'index.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showToast('File index.html siap upload ke GitHub! Link publik otomatis mode baca-saja.');
+        }
+
+        function applyViewModeVisibility() {
+            const topToolbar = document.querySelector('.sticky.top-0');
+            const publicFloat = document.getElementById('public-floating-actions');
+            const mainDoc = document.getElementById('cv-document');
+
+            if (isPublicViewMode) {
+                if (topToolbar) topToolbar.classList.add('hidden');
+                if (publicFloat) publicFloat.classList.remove('hidden');
+                if (mainDoc) {
+                    mainDoc.classList.remove('mt-6', 'sm:mt-8');
+                    mainDoc.classList.add('mt-4', 'sm:mt-8');
+                }
+            } else {
+                if (topToolbar) topToolbar.classList.remove('hidden');
+                if (publicFloat) publicFloat.classList.add('hidden');
+            }
+        }
+
+        // Sinkronisasi Input Kontak Real-Time
+        const contactBindings = [
+            { id: 'input-wa', key: 'wa', fallback: '+62 8XX-XXXX-XXXX' },
+            { id: 'input-email', key: 'email', fallback: 'reizal.ubaidillah@email.com' },
+            { id: 'input-linkedin', key: 'linkedin', fallback: 'linkedin.com/in/reizal-ubaidillah' },
+            { id: 'input-portfolio', key: 'portfolio', fallback: 'reizal-portofolio.web.app' }
+        ];
+
+        contactBindings.forEach(item => {
+            const inputEl = document.getElementById(item.id);
+            if (contactState[item.key] && contactState[item.key] !== item.fallback) {
+                inputEl.value = contactState[item.key];
+            }
+            inputEl.addEventListener('input', () => {
+                contactState[item.key] = inputEl.value.trim() || item.fallback;
+                renderCV();
+            });
+        });
+
+        let toastTimer;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-text').textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        if (uploadedPhotoDataUrl) {
+            document.getElementById('upload-btn-label').textContent = 'Ganti Foto';
+            document.getElementById('btn-remove-photo').classList.remove('hidden');
+        }
+
+        // Sinkronkan tombol aktif template & bahasa saat memuat dari snapshot
+        setTemplate(currentTemplate);
+        updateShapeButtonsUI();
+        applyViewModeVisibility();
+        renderCV();
+    </script>
+
+</body></html>
